@@ -171,7 +171,7 @@ img{height:auto}
   .commercial-cta{position:relative}
   .commercial-mark{display:block;position:absolute;width:94px;right:18px;bottom:18px;opacity:.5;pointer-events:none}
 }
-@media(prefers-reduced-motion:reduce){.commercial-mark .commercial-orbits{animation:none!important}.btn:hover>span[aria-hidden=true],.home-service-links a:hover>span{transform:none}}
+@media(prefers-reduced-motion:reduce){.commercial-mark .commercial-orbits{animation:none!important}.btn:hover,.btn:hover>span[aria-hidden=true],.home-service-links a:hover>span{transform:none}}
 
 /* Internal heroes retain their content while giving each story its own framing. */
 .page-hero--products,.page-hero--services,.page-hero--process,.page-hero--contact{background:#0b1d30}
