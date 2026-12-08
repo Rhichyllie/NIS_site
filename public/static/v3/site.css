@@ -136,3 +136,70 @@ img{height:auto}
   .service-problem-list article{grid-template-columns:1fr;gap:12px}
 }
 @media(prefers-reduced-motion:reduce){.home-orbit-lines,.home-orbit-symbol{transform:none!important;transition:none!important}}
+
+/* V3.5 — quiet, consistent navigation and a living commercial signature. */
+.site-header{background:rgba(247,250,252,.96);border-bottom-color:#d8e2ec;transition:background .25s,box-shadow .25s,border-color .25s}
+.site-header.is-scrolled{background:rgba(247,250,252,.98);border-bottom-color:#c4d2df;box-shadow:0 8px 28px #10203312}
+.nav{gap:clamp(18px,2.4vw,34px)}
+.brand{width:120px}
+.nav-links{gap:clamp(18px,2vw,29px)}
+.nav-links a{position:relative;padding-block:10px;transition:color .2s}
+.nav-links a:after{content:"";position:absolute;left:0;right:0;bottom:3px;height:2px;background:#246bfd;transform:scaleX(0);transform-origin:left;transition:transform .22s ease}
+.nav-links a:hover:after,.nav-links a[aria-current]:after{transform:scaleX(1)}
+.nav-links a[aria-current]{color:#164fbe}
+.nav>.btn{box-shadow:0 5px 16px #10203316}
+.nav>.btn:hover{background:#1a4fc0;color:#fff}
+.menu{border-color:#c6d3e0;background:#fff;min-height:44px;transition:background .2s,border-color .2s}
+.menu[aria-expanded=true]{background:#e9f1fb;border-color:#8faed2}
+.btn>span[aria-hidden=true],.home-service-links a>span{display:inline-block;transition:transform .22s ease}
+@media(hover:hover){.btn:hover>span[aria-hidden=true],.home-service-links a:hover>span{transform:translate(3px,-3px)}.faq-list summary:hover{color:#164fbe}}
+.commercial-cta{border:1px solid #284560;background:#102438;isolation:isolate}
+.commercial-copy{position:relative;z-index:1}
+.commercial-cta .actions{gap:12px}
+.commercial-cta .btn-light:hover{background:#d8f3ff}
+.commercial-mark{max-width:300px;overflow:visible}
+.commercial-energy{filter:drop-shadow(0 0 4px #62e1ff)}
+.commercial-mark[data-motion=running] .commercial-orbits{animation:commercial-breathe 12s ease-in-out infinite}
+@keyframes commercial-breathe{0%,100%{opacity:.75}50%{opacity:1}}
+.faq-more-list{margin-top:12px;padding-left:clamp(16px,2vw,28px);border-left:2px solid #cbdced}
+.faq-more-list details:last-child{border-bottom:0;padding-bottom:0}
+@media(max-width:760px){
+  .brand{width:105px}
+  .nav.has-menu .nav-links.open{padding:5px 0 16px;border-top:1px solid #d8e2ec}
+  .nav-links a{padding-block:8px}
+  .nav-links a:after{bottom:2px}
+  .commercial-cta{position:relative}
+  .commercial-mark{display:block;position:absolute;width:94px;right:18px;bottom:18px;opacity:.5;pointer-events:none}
+}
+@media(prefers-reduced-motion:reduce){.commercial-mark .commercial-orbits{animation:none!important}.btn:hover>span[aria-hidden=true],.home-service-links a:hover>span{transform:none}}
+
+/* Internal heroes retain their content while giving each story its own framing. */
+.page-hero--products,.page-hero--services,.page-hero--process,.page-hero--contact{background:#0b1d30}
+.page-hero--products .wrap,.page-hero--services .wrap,.page-hero--process .wrap,.page-hero--contact .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.85fr);gap:clamp(38px,6vw,88px);min-height:400px}
+.page-hero--products .hero-art{min-height:360px}
+.page-hero--products .hero-art .emblem{width:46%}
+.page-hero--products .hero-art .orbit{inset:0;width:100%;height:100%}
+.page-hero--products .hero-art .art-label{bottom:0}
+.interior-art{width:100%;max-width:540px;justify-self:end}
+.interior-art svg{width:100%;height:auto;overflow:visible}
+.product-detail{position:relative;isolation:isolate}
+.product-detail:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,transparent 59%,#ffffff07 59%,#ffffff07 calc(59% + 1px),transparent calc(59% + 1px))}
+.product-detail .wrap{gap:clamp(42px,6vw,88px)}
+.product-detail .product-scene{border:1px solid #ffffff30;box-shadow:18px 18px 0 #ffffff0a}
+.product-detail--tramita{background:#0e2738}
+.product-detail--ordume .product-scene{border-color:#9c9589;box-shadow:18px 18px 0 #2a667033}
+.product-detail--ordume .btn-blue{background:#c4893a;color:#13110e}
+.product-detail--ordume .btn-blue:hover{background:#e4b46e}
+.product-detail--elotria .product-scene{box-shadow:18px 18px 0 #00d6b41c}
+.product-detail--elotria .btn-blue{background:#00d6b4;color:#0b0d12}
+.product-detail--elotria .btn-blue:hover{background:#83f3df}
+@media(max-width:760px){
+  .nav.has-menu .nav-links.open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}
+  .nav.has-menu .nav-links.open a{display:flex;align-items:center;min-height:44px;border-bottom:1px solid #d8e2ec}
+  .page-hero--products .wrap,.page-hero--services .wrap,.page-hero--process .wrap,.page-hero--contact .wrap{grid-template-columns:1fr;min-height:0}
+  .page-hero--products .hero-art{min-height:250px}
+  .interior-art{max-width:480px;justify-self:center}
+  .product-detail .product-scene{box-shadow:9px 9px 0 #ffffff12}
+  .product-detail--ordume .product-scene{box-shadow:9px 9px 0 #2a667033}
+  .product-detail--elotria .product-scene{box-shadow:9px 9px 0 #00d6b41c}
+}

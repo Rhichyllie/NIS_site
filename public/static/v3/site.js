@@ -15,6 +15,16 @@
     });
   }
 
+  const header = document.querySelector('.site-header');
+  if (header) {
+    let scrolled = window.scrollY > 18;
+    header.classList.toggle('is-scrolled', scrolled);
+    window.addEventListener('scroll', () => {
+      const next = window.scrollY > 18;
+      if (next !== scrolled) { scrolled = next; header.classList.toggle('is-scrolled', scrolled); }
+    }, {passive:true});
+  }
+
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const guide = document.querySelector('[data-guide]');
   if (guide) {
@@ -93,6 +103,29 @@
     };
     syncOrbit();
     motion.addEventListener('change', syncOrbit);
+  }
+
+  // Continuous CTA motion runs only while visible, with motion permission and SVG support.
+  const commercialMark = document.querySelector('.commercial-mark');
+  if (commercialMark && 'IntersectionObserver' in window) {
+    const points = [...commercialMark.querySelectorAll('[data-commercial-motion]')];
+    const supported = points.length > 0 && points.every(point => typeof point.beginElement === 'function') &&
+      typeof commercialMark.pauseAnimations === 'function' && typeof commercialMark.unpauseAnimations === 'function';
+    let visible = false, started = false;
+    const sync = () => {
+      const running = supported && visible && !document.hidden && !reduceMotion.matches;
+      if (supported) {
+        if (running) {
+          commercialMark.unpauseAnimations();
+          if (!started) { points.forEach(point => point.beginElement()); started = true; }
+        } else commercialMark.pauseAnimations();
+      }
+      commercialMark.dataset.motion = running ? 'running' : 'paused';
+    };
+    new IntersectionObserver(entries => { visible = entries.some(entry => entry.isIntersecting); sync(); }, {threshold:.05}).observe(commercialMark);
+    reduceMotion.addEventListener('change', sync);
+    document.addEventListener('visibilitychange', sync);
+    sync();
   }
 
   const stage = document.querySelector('[data-signature-stage]');
