@@ -31,7 +31,7 @@ URL institucional: [www.nisconsultoria.com.br](https://www.nisconsultoria.com.br
 - `processos.html`
 - `contato.html`
 
-O portfólio não está ativo na navegação pública.
+A candidata V3 adiciona `produtos.html`, `tramita.html`, `ordume.html` e `elotria.html`. Consulte [NIS V3](docs/WEBSITE-V3.md) para identidade, status dos produtos, decisões e aceite.
 
 ## Requisitos
 
@@ -67,10 +67,10 @@ http://localhost:8000
 
 ## Fluxo de Edição
 
-1. Edite templates em `templates/`.
+1. Edite templates em `templates/` e os assets V3 em `static/v3/`.
 2. Edite assets fonte em `static/`.
 3. Rode `python render_pages.py`.
-4. Valide o resultado em `public/`.
+4. Valide o resultado em `public/` e execute `python scripts/check_site_v3.py`.
 5. Suba para o GitHub com `public/` atualizado.
 
 ## Deploy na Vercel
@@ -79,8 +79,8 @@ Este repositório está preparado para deploy estático na Vercel.
 
 Configuração usada:
 
-- Build Command: `python3 render_pages.py`
-- Install Command: `python3 -m pip install --quiet -r requirements.txt`
+- Build Command: `echo "Using committed public directory"`
+- Install Command: `echo "Skipping install"`
 - Output Directory: `public`
 - Framework Preset: `Other`
 

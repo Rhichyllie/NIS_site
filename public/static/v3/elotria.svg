@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 108" role="img" aria-label="Elotria Conversational Commerce OS">
+  <title>Elotria — Continuum preview lockup, dark background</title>
+  <defs>
+    <linearGradient id="elo1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00D6B4"/><stop offset="55%" stop-color="#165E79"/><stop offset="100%" stop-color="#8A6FF0"/></linearGradient>
+    <linearGradient id="elo2" x1="1" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8A6FF0"/><stop offset="55%" stop-color="#33265C"/><stop offset="100%" stop-color="#00D6B4"/></linearGradient>
+  </defs>
+  <rect width="320" height="108" fill="#0B0D12"/>
+  <g transform="translate(25 20)">
+    <path d="M0 25 Q0 0 25 0 H48 V25 H25 V48 H0 Z" fill="url(#elo1)"/>
+    <path d="M48 0 H50 Q75 0 75 25 Q75 48 48 48 Z" fill="url(#elo2)"/>
+    <path d="M0 48 H25 Q25 73 48 73 H25 Q0 73 0 48Z" fill="#8A6FF0"/>
+    <path d="M25 48 H50 Q75 48 75 73 H48 Q25 73 25 48" fill="url(#elo1)"/>
+  </g>
+  <text x="115" y="70" font-family="Sora, system-ui, sans-serif" font-size="45" font-weight="600" letter-spacing="-2" fill="#F7F5EE">elotria<tspan fill="#00D6B4">.</tspan></text>
+  <text x="117" y="89" font-family="Inter, system-ui, sans-serif" font-size="7" letter-spacing="1.4" fill="#B6B7C5">CONVERSATIONAL COMMERCE OS</text>
+</svg>
