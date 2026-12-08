@@ -20,3 +20,11 @@
 ## Limites de identidade
 
 Os três SVGs Ordume v2 foram incorporados anteriormente. A NIS ainda usa reconstrução aproximada, Tramita usa símbolo existente e Elotria a prévia Continuum: obter masters aprovados e validar aplicação conforme [issue #3](https://github.com/Rhichyllie/NIS_site/issues/3). Não substituir por marcas redesenhadas.
+
+## V3.3 — estudos do hero antes da implementação
+
+Os três estudos foram produzidos em HTML/SVG, com a mesma escala, e podem ser revistos em [fonte](design/hero-studies-v33.html) e nas capturas abaixo. São estudos de composição, não marcas novas nem interfaces dos produtos.
+
+1. [Eixos de fluxo](evidence/v33-study-a.png): faixas paralelas e cruzamentos técnicos ao lado da chamada. Tem boa leitura, mas oferece pouca profundidade e se aproxima mais de um grafismo plano.
+2. [Corte arquitetônico](evidence/v33-study-b.png): plano escuro de um lado e tipografia em superfície clara do outro, com volume isométrico central. É preciso e contrastante, porém o volume fechado comunica menos a passagem da informação.
+3. [Travessia](evidence/v33-study-c.png): planos diagonais em profundidade atravessados por conexões, composição escura assimétrica e texto editorial independente. Escolhido por unir fluxo e precisão, ser identificável sem depender do logotipo e permitir movimento de entrada discreto. O desenho final deve manter os textos e CTAs sempre legíveis, funcionar estaticamente e não alterar o SVG institucional.
