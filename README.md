@@ -24,14 +24,9 @@ URL institucional: [www.nisconsultoria.com.br](https://www.nisconsultoria.com.br
 `-- README.md
 ```
 
-## Páginas Ativas
+## Páginas da candidata V3.2
 
-- `index.html`
-- `servicos.html`
-- `processos.html`
-- `contato.html`
-
-A candidata V3 adiciona `produtos.html`, `tramita.html`, `ordume.html` e `elotria.html`. Consulte [NIS V3](docs/WEBSITE-V3.md) para identidade, status dos produtos, decisões e aceite.
+Além da página inicial, produtos, serviços, método e contato, a candidata inclui páginas de Tramita, Ordume e Elotria e três páginas por intenção: gestão documental, ERP para comércio e automação de processos. Consulte [NIS V3](docs/WEBSITE-V3.md) para identidade, status dos produtos, decisões e aceite.
 
 ## Requisitos
 
@@ -71,7 +66,7 @@ http://localhost:8000
 2. Edite assets fonte em `static/`.
 3. Rode `python render_pages.py`.
 4. Valide o resultado em `public/` e execute `python scripts/check_site_v3.py`.
-5. Suba para o GitHub com `public/` atualizado.
+5. Revise o diff e atualize a branch de desenvolvimento e o PR com `public/` atualizado. Não faça merge nem publique produção sem autorização.
 
 ## Deploy na Vercel
 
@@ -96,13 +91,6 @@ O arquivo `vercel.json` já declara esses parâmetros.
 - Confirmar que `public/favicon.ico` existe.
 - Confirmar que não há arquivos temporários no `git status`.
 
-## Publicação no GitHub
+## Revisão e continuidade
 
-```bash
-git status
-git add .
-git commit -m "Prepare static site for production deploy"
-git push origin main
-```
-
-Depois do push, conecte o repositório na Vercel e aponte o domínio `www.nisconsultoria.com.br` nas configurações do projeto.
+O PR de desenvolvimento é o local de revisão. Consulte [qualidade](docs/QUALITY-REPORT.md), [crescimento comercial](docs/COMMERCIAL-GROWTH.md) e [pendências](docs/ROADMAP.md). A promoção para produção e alterações de infraestrutura exigem autorização separada.

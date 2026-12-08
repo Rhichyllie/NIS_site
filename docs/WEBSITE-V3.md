@@ -26,3 +26,13 @@ Site institucional e README dos produtos, consultados para descrever capacidades
 - Movimento de seleção e paralaxe discreta com ponteiro fino, respeitando preferência por movimento reduzido. Referência https://web.dev/articles/animations-guide.
 - Próximo passo: medir conversão sem coletar conteúdo da conversa, após revisão de privacidade. Funil visita → interesse → conversa recebida → reunião → venda. Não confundir clique com lead recebido.
 - Referências de direção: https://www.nngroup.com/reports/b2b-websites-usability/ e https://www.navattic.com/report/b2b-buyer-first-best-practices-report-2024. Estudos orientam hipóteses, não garantem conversão.
+
+## V3.2 — NIS Flux
+
+Esta seção atualiza a candidata anterior. A direção escolhida e as outras duas opções estão em [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md). A homepage agora apresenta os problemas, um seletor com fluxo ilustrativo, produtos em composições próprias, serviços, segmentos, método, FAQ e contato. Não há novas bibliotecas JavaScript de produção; detalhes e avaliação estão em [MOTION-DESIGN.md](MOTION-DESIGN.md).
+
+O contato aceita `?interesse=tramita|ordume|elotria|servicos`, sem dados pessoais na URL de entrada. O formulário prepara a mensagem localmente; o visitante confirma no WhatsApp. As páginas de intenção tratam gestão documental, ERP para comércio e automação sem afirmar disponibilidade comercial não confirmada. O plano comercial e de medição está em [COMMERCIAL-GROWTH.md](COMMERCIAL-GROWTH.md).
+
+O gerador produz 11 páginas, `robots.txt` e sitemap com canonicals de produção. Metadados específicos, Open Graph e Organization usam dados já presentes no site. O cartão social 1200×630 é gerado a partir de `static/v3/social-card.svg`, que utiliza o lockup NIS existente; o master institucional permanece pendente. Os SVGs Ordume não foram alterados. O preview consultado retornou `X-Robots-Tag: noindex` e autenticação Vercel; a [documentação da Vercel](https://vercel.com/docs/headers/response-headers) descreve a proteção para previews, com exceções quando há domínio de produção atribuído. Não existe `noindex` global no HTML de produção.
+
+Ver [QUALITY-REPORT.md](QUALITY-REPORT.md) para os testes realizados e limites, e [ROADMAP.md](ROADMAP.md) para pendências vinculadas às issues. A revisão de marca, disponibilidade comercial, provas reais e preview protegido continua obrigatória antes de uma publicação em produção.
