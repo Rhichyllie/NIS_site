@@ -78,6 +78,23 @@
     }
   }
 
+  // The orbital points remain static without JS, on mobile and with reduced motion.
+  const orbitStage = document.querySelector('[data-orbit-stage]');
+  if (orbitStage) {
+    const motion = matchMedia('(min-width:761px) and (prefers-reduced-motion:no-preference)');
+    const points = [...orbitStage.querySelectorAll('[data-orbit-motion]')];
+    const syncOrbit = () => {
+      const enabled = motion.matches && points.every(point => typeof point.beginElement === 'function');
+      points.forEach(point => {
+        if (enabled) point.beginElement();
+        else if (typeof point.endElement === 'function') point.endElement();
+      });
+      orbitStage.dataset.motion = enabled ? 'on' : 'off';
+    };
+    syncOrbit();
+    motion.addEventListener('change', syncOrbit);
+  }
+
   const stage = document.querySelector('[data-signature-stage]');
   const finePointer = matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)');
   if (stage) {
