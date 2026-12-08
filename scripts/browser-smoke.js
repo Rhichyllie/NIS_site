@@ -14,18 +14,27 @@ async (page) => {
     for (const path of pages) {
       const response = await page.goto(base + '/' + path, {waitUntil:'domcontentloaded'});
       const data = await page.evaluate(() => ({scroll:document.documentElement.scrollWidth, viewport:innerWidth, h1:document.querySelectorAll('h1').length, header:document.querySelector('.site-header').getBoundingClientRect().height}));
-      check(width + '/' + path, response.status() === 200 && data.h1 === 1 && data.scroll <= data.viewport + 1 && data.header < 110, JSON.stringify(data));
+      data.status = response.status();
+      check(width + '/' + path, [200,304].includes(data.status) && data.h1 === 1 && data.scroll <= data.viewport + 1 && data.header < 110, JSON.stringify(data));
     }
   }
   await page.setViewportSize({width:390,height:844});
   await page.goto(base + '/index.html#guide-retail');
+  check('mobile hero starts without heavy entrance animation', await page.locator('.signature-plane').first().evaluate(el => getComputedStyle(el).animationName) === 'none');
   check('direct hash selects Ordume', await page.locator('#guide-retail').isVisible() && !(await page.locator('#guide-doc').isVisible()));
-  await page.locator('.menu').click();
+  await page.locator('.menu').focus();
+  await page.keyboard.press('Enter');
   check('mobile menu opens', await page.locator('.menu').getAttribute('aria-expanded') === 'true' && await page.locator('#nav-links').isVisible());
   await page.keyboard.press('Escape');
   check('Escape closes menu and restores focus', await page.locator('.menu').getAttribute('aria-expanded') === 'false' && await page.evaluate(() => document.activeElement === document.querySelector('.menu')));
   await page.locator('[data-choice="chat"]').click();
   check('solution choice changes result and hash', await page.locator('#guide-chat').isVisible() && new URL(page.url()).hash === '#guide-chat');
+  for (const [key, topic] of [['doc','tramita'],['retail','ordume'],['chat','elotria'],['custom','servicos']]) {
+    await page.locator('[data-choice="' + key + '"]').click();
+    const result = page.locator('[data-result="' + key + '"]');
+    const href = await result.locator('a[href*="interesse="]').getAttribute('href');
+    check('contextual CTA ' + key, await result.isVisible() && href.includes('interesse=' + topic));
+  }
   await page.locator('[data-choice="retail"]').click();
   await page.locator('#guide-retail a.plain').click();
   check('contact keeps Ordume context', await page.locator('#lead-topic').inputValue() === 'Ordume');
@@ -41,17 +50,30 @@ async (page) => {
   await page.goto(base + '/index.html');
   await page.keyboard.press('Tab');
   check('keyboard reaches skip link', await page.evaluate(() => document.activeElement.classList.contains('skip')));
+  check('skip link has visible focus', await page.locator('.skip').evaluate(el => getComputedStyle(el).outlineStyle !== 'none' && parseFloat(getComputedStyle(el).outlineWidth) >= 2));
   await page.locator('.faq-list summary').first().focus();
   await page.keyboard.press('Enter');
   check('FAQ opens by keyboard', await page.locator('.faq-list details').first().evaluate(el => el.open));
   await page.emulateMedia({reducedMotion:'reduce'});
   check('reduced motion disables flow animation', await page.locator('.flux-path-line').evaluate(el => getComputedStyle(el).animationName) === 'none');
+  check('reduced motion disables hero planes', await page.locator('.signature-plane').first().evaluate(el => getComputedStyle(el).animationName) === 'none');
+  check('product illustrations identify conceptual status', (await page.locator('.product-scene figcaption').allTextContents()).every(text => /conceitual/i.test(text)) && await page.locator('.product-scene figcaption').count() === 3);
   await page.emulateMedia({reducedMotion:'no-preference'});
+  await page.setViewportSize({width:1440,height:900});
+  await page.goto(base + '/index.html');
+  const pointer = await page.evaluate(() => matchMedia('(hover:hover) and (pointer:fine)').matches);
+  if (pointer) {
+    const box = await page.locator('[data-signature-stage]').boundingBox();
+    await page.mouse.move(Math.min(box.x + box.width * .8, 1400), box.y + box.height * .6);
+    await page.waitForFunction(() => document.querySelector('[data-signature-stage]').style.getPropertyValue('--pointer-x') !== '');
+    check('fine pointer moves signature within bounded range', await page.locator('[data-signature-stage]').evaluate(el => { const x = Math.abs(parseFloat(el.style.getPropertyValue('--pointer-x'))); return x > .1 && x <= 8; }));
+  } else check('fine pointer motion not applicable', true);
   const browser = page.context().browser();
   const nojs = await browser.newContext({javaScriptEnabled:false, viewport:{width:390,height:844}});
   const fallback = await nojs.newPage();
   await fallback.goto(base + '/index.html');
   check('without JS menu and all solution results remain available', await fallback.locator('#nav-links').isVisible() && await fallback.locator('.guide-result:visible').count() === 4);
+  check('without JS product stories remain available', await fallback.locator('.product-scene:visible').count() === 3);
   await fallback.goto(base + '/contato.html');
   check('without JS direct WhatsApp remains available', await fallback.getByRole('link',{name:'Falar pelo WhatsApp'}).isVisible());
   await nojs.close();
