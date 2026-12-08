@@ -1,744 +1,146 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sistemas e automação para empresas | NIS</title><meta name="description" content="A NIS cria produtos, automatiza tarefas e conecta sistemas para organizar o dia a dia da sua empresa."><meta name="theme-color" content="#102033"><meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="NIS"><meta property="og:image" content="https://www.nisconsultoria.com.br/static/v3/social-card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="NIS: tecnologia para organizar o trabalho da sua empresa"><meta name="twitter:card" content="summary_large_image"><meta property="og:title" content="Sistemas e automação para empresas | NIS"><meta property="og:description" content="A NIS cria produtos, automatiza tarefas e conecta sistemas para organizar o dia a dia da sua empresa."><meta property="og:url" content="https://www.nisconsultoria.com.br/"><link rel="canonical" href="https://www.nisconsultoria.com.br/"><link rel="icon" href="/static/v3/nis-symbol.svg" type="image/svg+xml"><link rel="stylesheet" href="/static/v3/site.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"NIS - Negócios, Inovações e Soluções LTDA","url":"https://www.nisconsultoria.com.br/","logo":"https://www.nisconsultoria.com.br/static/v3/nis-lockup.svg","email":"contato@nisconsultoria.com.br","telephone":"+55-47-99206-4403"}</script><script src="/static/v3/site.js" defer></script></head><body><a tabindex="0" class="skip" href="#main">Pular para o conteúdo</a><header class="site-header"><nav class="wrap nav" aria-label="Navegação principal"><a tabindex="0" class="brand" href="/index.html" aria-label="NIS, página inicial"><img src="/static/v3/nis-lockup.svg" alt="NIS" width="1253" height="438"></a><button class="menu" type="button" aria-controls="nav-links" aria-expanded="false">Menu</button><div id="nav-links" class="nav-links"><a tabindex="0" href="/index.html" aria-current="page">Início</a><a tabindex="0" href="/produtos.html">Produtos</a><a tabindex="0" href="/servicos.html">Serviços</a><a tabindex="0" href="/processos.html">Como trabalhamos</a><a tabindex="0" href="/contato.html">Contato</a></div><a tabindex="0" class="btn btn-dark" href="/contato.html#pedido">Falar com a NIS <span class="arrow" aria-hidden="true">↗</span></a></nav></header><script>
+(() => {
+  const nav = document.querySelector('.nav');
+  const toggle = document.querySelector('.menu');
+  const links = document.getElementById('nav-links');
+  if (!nav || !toggle || !links) return;
+  nav.classList.add('has-menu');
+  const close = () => { links.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); };
+  toggle.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  links.addEventListener('click', event => { if (event.target.closest('a')) close(); });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && links.classList.contains('open')) { close(); toggle.focus(); }
+  });
+})();
+</script>
+<main id="main">
 
-
-
-
-
-
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description"
-        content="A NIS organiza processos críticos com automação, gestão documental, integrações e soluções sob medida, com foco prioritário em logística e outras operações complexas.">
-  <meta property="og:title" content="NIS">
-  <meta property="og:description" content="Menos retrabalho, mais rastreabilidade e mais controle entre documentos, pessoas e sistemas.">
-  <meta property="og:image" content="/static/logo.svg">
-  <meta property="og:url" content="https://nisconsultoria.com.br/">
-  <meta name="theme-color" content="#5F7386">
-
-  <title>NIS - Home</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="icon" href="/static/favicon.ico" sizes="any">
-  <link rel="icon" href="/static/logo.svg" type="image/svg+xml">
-  <link rel="shortcut icon" href="/static/favicon.ico">
-
-  <link rel="stylesheet" href="/static/style.css">
-</head>
-<body class="home-page">
-
-  <header class="header-top" id="header">
-    <nav class="navbar" aria-label="Navegação principal">
-      <a href="/index.html" class="logo-link" aria-label="Página inicial da NIS">
-        <span class="brand-mark" aria-hidden="true">
-          <img src="/static/logo.svg" alt="">
-        </span>
-      </a>
-      <div class="nav-desktop" aria-label="Links principais">
-        <ul class="nav-links">
-          
-          <li><a href="/index.html"><span>Início</span></a></li>
-          
-          <li><a href="/servicos.html"><span>Soluções</span></a></li>
-          
-          <li><a href="/processos.html"><span>Método</span></a></li>
-          
-          <li><a href="/contato.html"><span>Contato</span></a></li>
-          
-        </ul>
-      </div>
-      <div class="header-actions">
-        <a href="/contato.html" class="btn-cta btn-header">
-          <span>Agendar conversa</span>
-          <span class="btn-header-arrow" aria-hidden="true"></span>
-        </a>
-        <button type="button" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-overlay">
-          <span class="hamburger"></span>
-          <span class="hamburger"></span>
-          <span class="hamburger"></span>
-        </button>
-      </div>
-    </nav>
-  </header>
-
-  <nav class="nav-overlay" id="nav-overlay" aria-label="Menu mobile" aria-hidden="true">
-    <div class="nav-overlay-panel">
-      <ul class="nav-overlay-list">
-        
-        <li><a href="/index.html"><span>Início</span></a></li>
-        
-        <li><a href="/servicos.html"><span>Soluções</span></a></li>
-        
-        <li><a href="/processos.html"><span>Método</span></a></li>
-        
-        <li><a href="/contato.html"><span>Contato</span></a></li>
-        
-      </ul>
-      <a href="/contato.html" class="btn-cta btn-header btn-header-mobile">
-        <span>Agendar conversa</span>
-        <span class="btn-header-arrow" aria-hidden="true"></span>
-      </a>
+<section class="flux-hero home-orbit-hero">
+  <div class="wrap home-orbit-grid">
+    <div class="flux-hero-copy home-orbit-copy">
+      <div class="kicker">Tecnologia empresarial</div>
+      <h1>Organize. <span>Automatize.</span> Faça seu negócio crescer.</h1>
+      <p>Sistemas para gestão, documentos e vendas. Soluções sob medida para simplificar sua rotina.</p>
+      <div class="actions"><a tabindex="0" class="btn btn-blue" href="#produtos">Conheça nossos sistemas <span aria-hidden="true">↗</span></a><a tabindex="0" class="btn btn-outline" href="/contato.html#pedido">Fale com nossa equipe <span aria-hidden="true">↗</span></a></div>
     </div>
-  </nav>
-
-  <main class="site-main">
-    
-
-<section class="hero-section hero-home">
-  <video class="hero-video" autoplay muted loop playsinline
-         poster="/static/imgs/hero-bg.jpg">
-    <source src="/static/videos/hero.mp4" type="video/mp4">
-  </video>
-  <div class="hero-overlay"></div>
-  <div class="hero-content hero-content-home">
-    <div class="hero-copy">
-      <div class="hero-copy-main">
-        <span class="hero-eyebrow">Logística e operações críticas</span>
-        <h1>
-          <span>Controle</span>
-          <span>para fluxos que</span>
-          <span>ainda vivem de</span>
-          <span>retrabalho.</span>
-        </h1>
-        <p class="hero-summary">A NIS organiza processos, documentos, integrações e software sob medida para dar clareza, rastreabilidade e controle ao que sustenta a operação.</p>
-      </div>
-      <div class="hero-copy-foot">
-        <div class="hero-actions">
-          <a href="/contato.html" class="btn-cta btn-hero-primary">Conversar sobre a operação</a>
-          <a href="/servicos.html" class="hero-link">
-            <span class="hero-link-copy">
-              <small>Fluxo, documento e integração</small>
-              <strong>Conhecer soluções</strong>
-            </span>
-          </a>
-        </div>
-        <p class="hero-note"><span class="hero-note-label">Maior aderência em</span> transportadoras, operadores logísticos, armazenagem e centros de distribuição.</p>
-      </div>
-    </div>
-
-    <div class="hero-aside">
-      <aside class="hero-panel">
-        <div class="hero-panel-head">
-          <span class="hero-panel-label">Onde a NIS entra com mais força</span>
-          <h2>Fluxo, documento e decisão na mesma estrutura.</h2>
-          <p>Menos ruído entre áreas. Mais controle sobre exceções, aprovações e evidências.</p>
-        </div>
-        <ul class="hero-panel-list" aria-label="Camadas de atuação da NIS">
-          <li>
-            <strong>Fluxo com regra</strong>
-            <span>Responsável, etapa e exceção com leitura clara.</span>
-          </li>
-          <li>
-            <strong>Documento com trilha</strong>
-            <span>Evidência, histórico e acesso no lugar certo.</span>
-          </li>
-          <li>
-            <strong>Integração na medida</strong>
-            <span>Sistemas e software conectados ao fluxo real da rotina.</span>
-          </li>
-        </ul>
-        <p class="hero-panel-note">Quando essas camadas se alinham, a operação ganha ritmo sem perder controle.</p>
-      </aside>
+    <div class="home-orbit-stage" data-signature-stage data-orbit-stage aria-hidden="true">
+      <svg class="home-orbit-lines" viewBox="0 0 500 420" role="presentation">
+        <defs><linearGradient id="home-orbit-light" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#28C7F7" stop-opacity=".07"/><stop offset=".52" stop-color="#28C7F7" stop-opacity=".72"/><stop offset="1" stop-color="#6F5CF3" stop-opacity=".12"/></linearGradient></defs>
+        <g fill="none" stroke="url(#home-orbit-light)" stroke-width="1.1"><ellipse cx="250" cy="210" rx="240" ry="108" transform="rotate(-30 250 210)"/><ellipse cx="250" cy="210" rx="210" ry="157" transform="rotate(34 250 210)"/><ellipse cx="250" cy="210" rx="180" ry="195" transform="rotate(-15 250 210)"/></g>
+        <g transform="rotate(-30 250 210)"><g transform="translate(10 210)"><circle class="home-orbit-energy" r="3" fill="#78e6ff"><animateMotion data-orbit-motion begin="indefinite" dur="10s" repeatCount="2" fill="freeze" path="M0 0 a240 108 0 1 1 480 0 a240 108 0 1 1 -480 0"/></circle></g></g>
+        <g transform="rotate(34 250 210)"><g transform="translate(40 210)"><circle class="home-orbit-energy" r="2.4" fill="#a3eaff"><animateMotion data-orbit-motion begin="indefinite" dur="13s" repeatCount="2" fill="freeze" path="M0 0 a210 157 0 1 1 420 0 a210 157 0 1 1 -420 0"/></circle></g></g>
+        <g transform="rotate(-15 250 210)"><g transform="translate(70 210)"><circle class="home-orbit-energy" r="2.8" fill="#a697ff"><animateMotion data-orbit-motion begin="indefinite" dur="15s" repeatCount="2" fill="freeze" path="M0 0 a180 195 0 1 1 360 0 a180 195 0 1 1 -360 0"/></circle></g></g>
+      </svg>
+      <img class="home-orbit-symbol" src="/static/v3/nis-symbol.svg" alt="" width="377" height="438" fetchpriority="high">
     </div>
   </div>
 </section>
 
-<div class="home-stage home-flow">
-  <section class="editorial-section pain-section" aria-labelledby="pain-title">
-    <div class="pain-shell">
-      <div class="pain-layout">
-        <div class="pain-intro">
-          <div class="section-intro section-intro--compact pain-intro-copy">
-            <div class="pain-intro-head">
-              <span class="eyebrow">Onde a operação perde controle</span>
-              <span class="pain-intro-kicker">Operação fragmentada</span>
-            </div>
-            <h2 id="pain-title">O desgaste raramente nasce de uma única ferramenta. Ele aparece entre etapas.</h2>
-            <p>Quando pessoas, documentos, aprovações e sistemas dependem de controles paralelos, a rotina custa mais do que deveria.</p>
-            <div class="pain-intro-trace" aria-hidden="true">
-              <span></span>
-              <span></span>
-            </div>
-          </div>
-          <div class="pain-intro-support">
-            <span class="pain-intro-support-label">A fricção costuma aparecer entre</span>
-            <p>Pessoas, documentos, aprovações e sistemas que tentam se confirmar fora do mesmo fluxo.</p>
-          </div>
-        </div>
+<section class="section showcase signature-showcase" id="produtos"><div class="wrap">
+  <div class="heading"><div><div class="kicker">Produtos NIS</div><h2>Um sistema para cada desafio.</h2></div><p>Conheça nossos produtos e o estágio de cada um.</p></div>
+  <article class="showcase-row showcase-tramita" data-story>
+    <figure class="product-scene scene-tramita">
+  <div class="scene-top"><img src="/static/v3/tramita.svg" alt="Símbolo Tramita" width="541" height="312"><span>DOCUMENTOS / 01</span></div>
+  <svg class="scene-art scene-document" viewBox="0 0 500 220" aria-hidden="true">
+    <path d="M58 170H439" class="scene-trace" fill="none" stroke="#237f9e" stroke-width="1.5"/>
+    <g transform="translate(158 8) rotate(-8 82 98)"><path d="M15 17H154V194H15Z" fill="#bdd8df"/><path d="M0 0H139L165 26V178H0Z" fill="#fff" stroke="#9ebfc7"/><path d="M139 0V26H165" fill="#d9eef0" stroke="#9ebfc7"/><path d="M23 48H117M23 65H131M23 82H109M23 116H98" stroke="#a5bbc4" stroke-width="4"/><circle cx="124" cy="135" r="20" fill="none" stroke="#159798" stroke-width="2"/><path d="M115 135l7 7 12-15" fill="none" stroke="#159798" stroke-width="2.5"/></g>
+    <circle cx="58" cy="170" r="4" fill="#237f9e"/><circle cx="439" cy="170" r="4" fill="#237f9e"/>
+  </svg>
+  <ol class="scene-sequence"><li>Receber</li><li>Revisar</li><li>Aprovar</li><li>Histórico</li></ol>
+  <figcaption>Fluxo conceitual · não é uma tela do sistema</figcaption>
+</figure>
 
-        <div class="pain-grid-shell">
-          <div class="pain-grid-meta" aria-hidden="true">
-            <span class="pain-grid-meta-label">Pontos de ruptura recorrentes</span>
-            <span class="pain-grid-meta-line"></span>
-          </div>
-          <div class="pain-grid" aria-label="Principais dores operacionais recorrentes">
-          
-          <article class="pain-card">
-            <span class="pain-card-index">01</span>
-            <div class="pain-card-body">
-              <h3>Aprovação dispersa</h3>
-              <p>Exceções e liberações fora do fluxo, sem dono claro nem histórico confiável.</p>
-            </div>
-          </article>
-          
-          <article class="pain-card">
-            <span class="pain-card-index">02</span>
-            <div class="pain-card-body">
-              <h3>Documento sem trilha</h3>
-              <p>Comprovantes e evidências espalhados entre pessoas, pastas e sistemas paralelos.</p>
-            </div>
-          </article>
-          
-          <article class="pain-card">
-            <span class="pain-card-index">03</span>
-            <div class="pain-card-body">
-              <h3>Retrabalho operacional</h3>
-              <p>Sistemas sem integração, digitação repetida e conferência manual na rotina crítica.</p>
-            </div>
-          </article>
-          
-          </div>
-        </div>
-      </div>
+    <div class="showcase-copy"><span class="status available">Solicite uma demonstração</span><h3>Tramita</h3><p>Documentos, revisões e aprovações em um só lugar.</p><div class="showcase-actions"><a tabindex="0" class="plain" href="/tramita.html">Conhecer o Tramita <span aria-hidden="true">↗</span></a><a tabindex="0" class="scene-contact" href="/contato.html?interesse=tramita#pedido">Solicitar demonstração <span aria-hidden="true">↗</span></a></div></div>
+  </article>
+  <article class="showcase-row showcase-ordume" data-story>
+    <figure class="product-scene scene-ordume">
+  <div class="scene-top"><img src="/static/v3/ordume-light.svg" alt="Ordume" width="337" height="100"><span>GESTÃO / 02</span></div>
+  <div class="ordume-scene-body"><div><span class="scene-overline">UMA ROTINA CONECTADA</span><strong>Da compra<br>à venda.</strong></div><svg class="scene-art ordume-goods" viewBox="0 0 340 220" aria-hidden="true">
+    <path class="scene-trace" d="M40 169H300" fill="none" stroke="#2a6670" stroke-width="2" stroke-dasharray="4 6"/>
+    <g stroke="#2a6670" stroke-width="2.5" stroke-linejoin="round"><path d="M27 72l38-20 38 20-38 21z" fill="#e4dfd5"/><path d="M27 72v52l38 22V93z" fill="#f5f1ea"/><path d="M103 72v52l-38 22V93z" fill="#c4893a"/><path d="M46 62l38 21" fill="none"/><path d="M119 49l39-20 39 20-39 21z" fill="#f5f1ea"/><path d="M119 49v57l39 22V70z" fill="#e4dfd5"/><path d="M197 49v57l-39 22V70z" fill="#c4893a"/><path d="M133 119l27-14 27 14-27 15z" fill="#f5f1ea"/><path d="M133 119v27l27 15v-27z" fill="#e4dfd5"/><path d="M187 119v27l-27 15v-27z" fill="#c4893a"/><path d="M226 47h75v98l-9-6-9 6-9-6-9 6-9-6-9 6-10-6-11 6z" fill="#f5f1ea"/><path d="M241 68h44m-44 14h34m-34 14h42m-42 19h23" fill="none"/></g>
+    <circle cx="65" cy="169" r="4" fill="#c4893a"/><circle cx="160" cy="169" r="4" fill="#c4893a"/><circle cx="263" cy="169" r="4" fill="#c4893a"/>
+  </svg></div>
+  <ol class="scene-sequence"><li>Compra</li><li>Estoque</li><li>Venda</li></ol>
+  <figcaption>Fluxo conceitual · produto em desenvolvimento</figcaption>
+</figure>
+
+    <div class="showcase-copy"><span class="status">Em desenvolvimento</span><h3>Ordume</h3><p>Uma proposta de gestão de estoque, compras, vendas e finanças em um só sistema.</p><div class="showcase-actions"><a tabindex="0" class="plain" href="/ordume.html">Conhecer o Ordume <span aria-hidden="true">↗</span></a><a tabindex="0" class="scene-contact" href="/contato.html?interesse=ordume#pedido">Registrar interesse <span aria-hidden="true">↗</span></a></div></div>
+  </article>
+  <article class="showcase-row showcase-elotria" data-story>
+    <figure class="product-scene scene-elotria">
+  <div class="scene-top"><img src="/static/v3/elotria.svg" alt="Elotria" width="320" height="108"><span>COMÉRCIO / 03</span></div>
+  <svg class="scene-art continuum-journey" viewBox="0 0 500 220" aria-hidden="true"><defs><linearGradient id="continuum-flow" gradientUnits="userSpaceOnUse" x1="28" y1="0" x2="472" y2="0"><stop stop-color="#00d6b4"/><stop offset="1" stop-color="#8a6ff0"/></linearGradient></defs>
+    <path class="scene-trace" d="M28 151H472" fill="none" stroke="url(#continuum-flow)" stroke-width="2" stroke-dasharray="4 7"/>
+    <g fill="#10191c" stroke="#00d6b4" stroke-width="2.5" stroke-linejoin="round"><path d="M37 56h98v65H92l-19 17v-17H37z"/><path d="M56 76h60M56 92h44" fill="none"/><path d="M201 49h95v82h-95z"/><path d="M215 63h31v30h-31zM255 65h27m-27 11h22m-62 34h67" fill="none"/></g>
+    <g fill="#171620" stroke="#a28cf5" stroke-width="2.5" stroke-linejoin="round"><path d="M365 45h87v91l-9-6-9 6-9-6-9 6-9-6-9 6-9-6-10 6-14-6z"/><path d="M382 67h53m-53 14h39m-39 14h47m-47 16h22" fill="none"/></g>
+    <g fill="#00d6b4"><circle cx="86" cy="151" r="4"/><circle cx="249" cy="151" r="4"/></g><circle cx="408" cy="151" r="4" fill="#a28cf5"/>
+  </svg>
+  <ol class="scene-sequence"><li>Conversa</li><li>Catálogo</li><li>Pedido</li></ol>
+  <figcaption>Jornada conceitual · produto em desenvolvimento</figcaption>
+</figure>
+
+    <div class="showcase-copy"><span class="status">Em breve</span><h3>Elotria</h3><p>Uma proposta para ir do atendimento ao pedido, sem perder a conversa.</p><div class="showcase-actions"><a tabindex="0" class="plain" href="/elotria.html">Conhecer a proposta <span aria-hidden="true">↗</span></a><a tabindex="0" class="scene-contact" href="/contato.html?interesse=elotria#pedido">Registrar interesse <span aria-hidden="true">↗</span></a></div></div>
+  </article>
+</div></section>
+
+<section class="section guide-section" id="encontre-sua-solucao"><div class="wrap">
+  <div class="heading"><div><div class="kicker">Encontre sua solução</div><h2>O que sua empresa precisa organizar?</h2></div><p>Escolha um desafio para descobrir por onde começar.</p></div>
+  <div class="solution-guide" data-guide>
+    <div class="guide-options" role="group" aria-label="Escolha sua necessidade">
+      <a tabindex="0" href="#guide-doc" class="guide-option" data-choice="doc"><strong>Documentos e aprovações</strong><span aria-hidden="true">↗</span></a>
+      <a tabindex="0" href="#guide-retail" class="guide-option" data-choice="retail"><strong>Estoque e vendas</strong><span aria-hidden="true">↗</span></a>
+      <a tabindex="0" href="#guide-chat" class="guide-option" data-choice="chat"><strong>Atendimento e pedidos</strong><span aria-hidden="true">↗</span></a>
+      <a tabindex="0" href="#guide-custom" class="guide-option" data-choice="custom"><strong>Tarefas e sistemas</strong><span aria-hidden="true">↗</span></a>
     </div>
-  </section>
-
-  <section class="editorial-section how-section" aria-labelledby="how-title">
-    <div class="how-shell">
-      <div class="how-layout">
-        <div class="how-intro">
-          <div class="section-intro section-intro--compact how-intro-copy">
-            <div class="how-intro-head">
-              <span class="eyebrow">Como a NIS atua</span>
-              <span class="how-intro-kicker">Método aplicado</span>
-            </div>
-            <h2 id="how-title">A NIS organiza o fluxo certo antes de automatizar qualquer etapa.</h2>
-            <p>Antes de colocar ferramenta no centro, a NIS lê o fluxo real, define a lógica do processo e só então encaixa documento, integração e software com aderência operacional.</p>
-            <div class="how-intro-trace" aria-hidden="true">
-              <span></span>
-              <span></span>
-            </div>
-          </div>
-
-          <div class="how-intro-support">
-            <span class="how-intro-support-label">Intervenção calibrada</span>
-            <p><strong>Leitura operacional, desenho de processo, organização documental, integrações e desenvolvimento</strong> entram na medida exata do problema.</p>
-            <span class="how-intro-support-note">Método antes da ferramenta. Estrutura antes da escala.</span>
-          </div>
-        </div>
-
-        <div class="how-steps-shell">
-          <div class="how-steps-meta" aria-hidden="true">
-            <span class="how-steps-meta-label">Da leitura à base evolutiva</span>
-            <span class="how-steps-meta-line"></span>
-          </div>
-
-          <div class="process-steps" aria-label="Etapas de atuação da NIS">
-            
-            <article class="process-step process-step--1">
-              <div class="process-step-top">
-                <span class="step-index">01</span>
-                <span class="process-step-kicker">
-                  
-                  Diagnóstico operacional
-                  
-                </span>
-              </div>
-
-              <div class="process-step-body">
-                <h3>Lemos o fluxo real da operação</h3>
-                <p>Mapeamos gargalos, documentos, exceções e dependências antes de propor tecnologia.</p>
-              </div>
-            </article>
-            
-            <article class="process-step process-step--2">
-              <div class="process-step-top">
-                <span class="step-index">02</span>
-                <span class="process-step-kicker">
-                  
-                  Desenho e decisão
-                  
-                </span>
-              </div>
-
-              <div class="process-step-body">
-                <h3>Desenhamos a solução certa</h3>
-                <p>Estruturamos processo, regras e integrações para reduzir atrito com clareza.</p>
-              </div>
-            </article>
-            
-            <article class="process-step process-step--3">
-              <div class="process-step-top">
-                <span class="step-index">03</span>
-                <span class="process-step-kicker">
-                  
-                  Implementação evolutiva
-                  
-                </span>
-              </div>
-
-              <div class="process-step-body">
-                <h3>Implementamos com base evolutiva</h3>
-                <p>Automação, gestão documental, software e dados entram como base evolutiva.</p>
-              </div>
-            </article>
-            
-          </div>
-        </div>
-      </div>
+    <div class="guide-results" aria-live="polite">
+      <article class="guide-result doc" id="guide-doc" data-result="doc">
+        <div class="guide-top"><img src="/static/v3/tramita.svg" alt="Tramita" width="541" height="312"><span>Solicite uma demonstração</span></div>
+        <h3>Saiba quem aprova.</h3><p>Organize documentos, revisões e responsáveis com o Tramita.</p>
+        <div class="guide-flow" role="group" aria-label="Exemplo ilustrativo: documento recebido, revisão, aprovação e histórico"><div style="--step:0"><span class="flow-dot"></span>Recebido</div><div style="--step:1"><span class="flow-dot"></span>Revisão</div><div style="--step:2"><span class="flow-dot"></span>Aprovar</div><div style="--step:3"><span class="flow-dot"></span>Histórico</div></div>
+        <p class="guide-micro">Fluxo ilustrativo</p><div class="actions"><a tabindex="0" class="btn btn-dark" href="/contato.html?interesse=tramita#pedido">Solicitar demonstração <span aria-hidden="true">↗</span></a><a tabindex="0" class="plain" href="/tramita.html">Conhecer Tramita <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="guide-result retail" id="guide-retail" data-result="retail">
+        <div class="guide-top"><img src="/static/v3/ordume-light.svg" alt="Ordume" width="337" height="100"><span>Em desenvolvimento</span></div>
+        <h3>Da compra à venda.</h3><p>O Ordume está sendo desenvolvido para conectar estoque, vendas e finanças.</p>
+        <div class="guide-flow" role="group" aria-label="Exemplo ilustrativo de fluxo"><div style="--step:0"><span class="flow-dot"></span>Compra</div><div style="--step:1"><span class="flow-dot"></span>Estoque</div><div style="--step:2"><span class="flow-dot"></span>Venda</div></div>
+        <p class="guide-micro">Fluxo ilustrativo</p><div class="actions"><a tabindex="0" class="btn btn-dark" href="/contato.html?interesse=ordume#pedido">Registrar interesse <span aria-hidden="true">↗</span></a><a tabindex="0" class="plain" href="/ordume.html">Conhecer Ordume <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="guide-result chat" id="guide-chat" data-result="chat">
+        <div class="guide-top"><img src="/static/v3/elotria.svg" alt="Elotria" width="320" height="108"><span>Em breve</span></div>
+        <h3>Atenda e venda.</h3><p>Elotria: atendimento e vendas, em desenvolvimento.</p>
+        <div class="guide-flow" role="group" aria-label="Exemplo ilustrativo de fluxo"><div style="--step:0"><span class="flow-dot"></span>Conversa</div><div style="--step:1"><span class="flow-dot"></span>Catálogo</div><div style="--step:2"><span class="flow-dot"></span>Pedido</div></div>
+        <p class="guide-micro">Fluxo ilustrativo</p><div class="actions"><a tabindex="0" class="btn btn-dark" href="/contato.html?interesse=elotria#pedido">Registrar interesse <span aria-hidden="true">↗</span></a><a tabindex="0" class="plain" href="/elotria.html">Conhecer proposta <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="guide-result custom" id="guide-custom" data-result="custom">
+        <div class="guide-top"><img src="/static/v3/nis-lockup.svg" alt="NIS" width="1253" height="438"><span>Serviços NIS</span></div>
+        <h3>Automatize tarefas.</h3><p>Automação, integração e software sob medida para sua rotina.</p>
+        <div class="guide-flow" role="group" aria-label="Exemplo ilustrativo de fluxo"><div style="--step:0"><span class="flow-dot"></span>Entender</div><div style="--step:1"><span class="flow-dot"></span>Planejar</div><div style="--step:2"><span class="flow-dot"></span>Implementar</div></div>
+        <p class="guide-micro">Fluxo ilustrativo</p><div class="actions"><a tabindex="0" class="btn btn-dark" href="/contato.html?interesse=servicos#pedido">Conversar com a NIS <span aria-hidden="true">↗</span></a><a tabindex="0" class="plain" href="/servicos.html">Conhecer serviços <span aria-hidden="true">↗</span></a></div>
+      </article>
     </div>
-  </section>
+  </div>
+</div></section>
 
-  <section class="editorial-section solutions-home-section section-shell section-shell--muted" aria-labelledby="solutions-title">
-    <div class="solutions-intro">
-      <div class="section-intro section-intro--compact solutions-intro-copy">
-        <div class="solutions-intro-head">
-          <span class="eyebrow">Pilares de solução</span>
-          <span class="solutions-intro-kicker">Arquitetura aplicada</span>
-        </div>
-        <h2 id="solutions-title">Soluções para dar clareza, controle e continuidade à operação.</h2>
-        <p>Cada frente atua sozinha ou em conjunto, conforme o atrito entre processo, documento e sistema.</p>
-        <div class="solutions-intro-trace" aria-hidden="true">
-          <span></span>
-          <span></span>
-        </div>
-      </div>
-
-      <aside class="solutions-intro-support">
-        <span class="solutions-intro-support-label">Estrutura modular de entrega</span>
-        <p><strong>Quatro frentes complementares</strong> que entram separadamente ou em combinação para reduzir atrito entre processo, documento, integração e leitura operacional.</p>
-        <div class="solutions-intro-signals" aria-label="Resultados estruturais da atuação da NIS">
-          <span>Clareza de etapa</span>
-          <span>Controle documental</span>
-          <span>Continuidade sistêmica</span>
-        </div>
-      </aside>
-    </div>
-
-    <div class="solutions-grid-shell">
-      <div class="solutions-grid-meta" aria-hidden="true">
-        <span class="solutions-grid-meta-label">Processo, documento, integração e produto aplicados com aderência</span>
-        <span class="solutions-grid-meta-line"></span>
-      </div>
-
-      <div class="highlight-section highlight-section--solutions" aria-label="Principais pilares de solução">
-        
-        <article class="highlight-card highlight-card--automation highlight-card--featured highlight-card--priority">
-          <div class="highlight-image" aria-hidden="true">
-          </div>
-          <div class="highlight-text">
-            <div class="highlight-card-meta">
-              <span class="card-kicker">Fluxo e decisão</span>
-              <span class="highlight-card-meta-line" aria-hidden="true"></span>
-            </div>
-            <div class="highlight-copy">
-              <h3>Processos e aprovações</h3>
-              <p>Fluxos com regra, responsável e trilha de decisão.</p>
-            </div>
-            <ul class="card-points">
-              
-              <li>Pedidos e exceções com dono claro</li>
-              
-              <li>Mais previsibilidade entre etapas</li>
-              
-            </ul>
-            <a href="/servicos.html#processos" class="btn-highlight">
-              <span>Ver solução</span>
-              <span class="btn-highlight-icon" aria-hidden="true">&#8594;</span>
-            </a>
-          </div>
-        </article>
-        
-        <article class="highlight-card highlight-card--documents">
-          <div class="highlight-image" aria-hidden="true">
-          </div>
-          <div class="highlight-text">
-            <div class="highlight-card-meta">
-              <span class="card-kicker">Documento e evidência</span>
-              <span class="highlight-card-meta-line" aria-hidden="true"></span>
-            </div>
-            <div class="highlight-copy">
-              <h3>Documentos e controle operacional</h3>
-              <p>Documentos críticos com acesso, versionamento e rastreabilidade.</p>
-            </div>
-            <ul class="card-points">
-              
-              <li>Menos busca manual</li>
-              
-              <li>Mais segurança e rastreabilidade</li>
-              
-            </ul>
-            <a href="/servicos.html#documentos" class="btn-highlight">
-              <span>Ver solução</span>
-              <span class="btn-highlight-icon" aria-hidden="true">&#8594;</span>
-            </a>
-          </div>
-        </article>
-        
-        <article class="highlight-card highlight-card--integrations">
-          <div class="highlight-image" aria-hidden="true">
-          </div>
-          <div class="highlight-text">
-            <div class="highlight-card-meta">
-              <span class="card-kicker">Sistema e automação</span>
-              <span class="highlight-card-meta-line" aria-hidden="true"></span>
-            </div>
-            <div class="highlight-copy">
-              <h3>Integrações e automações</h3>
-              <p>Sistemas conectados e tarefas repetitivas fora da rotina manual.</p>
-            </div>
-            <ul class="card-points">
-              
-              <li>ERP, TMS, WMS e legados</li>
-              
-              <li>Menos digitação e conciliação</li>
-              
-            </ul>
-            <a href="/servicos.html#integracoes" class="btn-highlight">
-              <span>Ver solução</span>
-              <span class="btn-highlight-icon" aria-hidden="true">&#8594;</span>
-            </a>
-          </div>
-        </article>
-        
-        <article class="highlight-card highlight-card--data highlight-card--featured highlight-card--media-left highlight-card--priority">
-          <div class="highlight-image" aria-hidden="true">
-          </div>
-          <div class="highlight-text">
-            <div class="highlight-card-meta">
-              <span class="card-kicker">Produto e inteligência</span>
-              <span class="highlight-card-meta-line" aria-hidden="true"></span>
-            </div>
-            <div class="highlight-copy">
-              <h3>Soluções sob medida e dados</h3>
-              <p>Software, dashboards e dados quando a operação pede algo específico.</p>
-            </div>
-            <ul class="card-points">
-              
-              <li>Portais, APIs e painéis</li>
-              
-              <li>Mais leitura da operação</li>
-              
-            </ul>
-            <a href="/servicos.html#sob-medida" class="btn-highlight">
-              <span>Ver solução</span>
-              <span class="btn-highlight-icon" aria-hidden="true">&#8594;</span>
-            </a>
-          </div>
-        </article>
-        
-      </div>
-    </div>
-  </section>
-
-  <section class="destaque-section destaque-section--logistics destaque-section--logistics-home">
-    <div class="destaque-content">
-      <div class="destaque-text">
-        <div class="destaque-copy-shell">
-          <div class="destaque-heading">
-            <span class="eyebrow">Onde a aderência é mais imediata</span>
-            <span class="destaque-heading-line" aria-hidden="true"></span>
-          </div>
-          <h2>Em logística, esses gargalos aparecem com mais frequência e urgência.</h2>
-          <p>Transportadoras, operadores logísticos, armazenagem e centros de distribuição convivem com documentos, exceções, aprovações e sistemas que precisam conversar melhor.</p>
-        </div>
-        <ul class="destaque-list">
-          
-          <li>
-            <span class="destaque-icon" aria-hidden="true"></span>
-            <span class="destaque-item-text">Operadores logísticos, transportadoras, armazenagem e centros de distribuição.</span>
-          </li>
-          
-          <li>
-            <span class="destaque-icon" aria-hidden="true"></span>
-            <span class="destaque-item-text">Rotinas com anexos, comprovantes, pendências, conferências e exceções operacionais.</span>
-          </li>
-          
-          <li>
-            <span class="destaque-icon" aria-hidden="true"></span>
-            <span class="destaque-item-text">Necessidade de rastrear o que aconteceu, quem aprovou, onde está o documento e qual etapa está parada.</span>
-          </li>
-          
-          <li>
-            <span class="destaque-icon" aria-hidden="true"></span>
-            <span class="destaque-item-text">Integração entre pessoas, documentos e sistemas para ganhar controle sem travar a operação.</span>
-          </li>
-          
-        </ul>
-      </div>
-      <div class="destaque-image">
-        <div class="destaque-image-shell">
-          <img src="/static/imgs/carga.png" alt="Operação em andamento com foco em controle e rastreabilidade" loading="lazy" decoding="async">
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="info-section-flexibility--home" aria-labelledby="flexibility-title">
-    <div class="flexibility-layout">
-      <div class="flexibility-editorial">
-        <div class="flexibility-editorial-shell">
-          <div class="flexibility-heading">
-            <span class="eyebrow">Além da logística</span>
-            <span class="flexibility-heading-line" aria-hidden="true"></span>
-          </div>
-          <div class="flexibility-copy">
-            <h2 id="flexibility-title">A mesma base organiza outras rotinas críticas.</h2>
-            <p>Quando fluxo, documento ou integração travam a rotina, a NIS estrutura a solução no contexto certo.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="flexibility-applications">
-        
-        <article class="flexibility-card flexibility-card--feature">
-          <div class="flexibility-card-shell">
-            <span class="flexibility-card-line" aria-hidden="true"></span>
-            <div class="flexibility-card-copy">
-              <h3>Backoffice e operação</h3>
-              <p>Aprovações, anexos e dependências entre áreas com mais ordem e rastreabilidade.</p>
-            </div>
-          </div>
-        </article>
-        
-        <article class="flexibility-card">
-          <div class="flexibility-card-shell">
-            <span class="flexibility-card-line" aria-hidden="true"></span>
-            <div class="flexibility-card-copy">
-              <h3>Software sob medida</h3>
-              <p>Portais, aplicações e APIs quando a operação não cabe em ferramenta pronta.</p>
-            </div>
-          </div>
-        </article>
-        
-        <article class="flexibility-card">
-          <div class="flexibility-card-shell">
-            <span class="flexibility-card-line" aria-hidden="true"></span>
-            <div class="flexibility-card-copy">
-              <h3>Dados e visibilidade</h3>
-              <p>Painéis e estruturas de dados para acompanhar o fluxo com clareza.</p>
-            </div>
-          </div>
-        </article>
-        
-      </div>
-    </div>
-  </section>
-
-  <section class="cta-section--home" aria-labelledby="home-cta-title">
-    <div class="cta-copy">
-      <div class="cta-eyebrow-row">
-        <span class="eyebrow">Próximo passo</span>
-        <span class="cta-eyebrow-line" aria-hidden="true"></span>
-        <span class="cta-eyebrow-note">Diagnóstico aplicado ao fluxo crítico</span>
-      </div>
-
-      <div class="cta-copy-body">
-        <h2 id="home-cta-title">Quando a operação trava entre processo, documento e sistema, a NIS estrutura o caminho para avançar.</h2>
-        <p>A conversa parte do atrito mais crítico e vira uma solução aplicada ao fluxo real da operação.</p>
-      </div>
-
-      <div class="cta-actions-home">
-        <a href="/contato.html" class="btn-cta-alt cta-primary">
-          <span>Agendar conversa</span>
-          <span class="cta-btn-arrow" aria-hidden="true"></span>
-        </a>
-        <a href="/servicos.html" class="btn-highlight cta-secondary">
-          <span>Explorar soluções</span>
-          <span class="cta-btn-arrow" aria-hidden="true"></span>
-        </a>
-      </div>
-
-      <div class="cta-proof">
-        <span class="cta-proof-dot" aria-hidden="true"></span>
-        <p>
-          <span>Leitura objetiva</span>
-          <span>Decisão segura</span>
-          <span>Próximo passo claro</span>
-        </p>
-      </div>
-    </div>
-
-    <aside class="cta-visual-panel" aria-hidden="true">
-      <div class="cta-visual-shell">
-        <div class="cta-visual-heading">
-          <span class="cta-visual-kicker">Antes / NIS / Depois</span>
-          <p>Da rotina fragmentada para uma arquitetura operacional mais clara.</p>
-        </div>
-
-        <div class="cta-shift-panel">
-          <section class="cta-shift-stage cta-shift-stage--before">
-            <div class="cta-stage-head">
-              <span class="cta-shift-label">Antes</span>
-              <span class="cta-stage-state">fragmentado</span>
-            </div>
-            <div class="cta-shift-cloud">
-              <span class="cta-shift-chip cta-shift-chip--process">Processo</span>
-              <span class="cta-shift-chip cta-shift-chip--document">Documento</span>
-              <span class="cta-shift-chip cta-shift-chip--approval">Aprovação</span>
-              <span class="cta-shift-chip cta-shift-chip--system">Sistema</span>
-            </div>
-            <p class="cta-stage-note">Peças críticas dispersas, com pouca leitura comum.</p>
-          </section>
-
-          <div class="cta-shift-pivot">
-            <span class="cta-pivot-mark">NIS</span>
-            <strong>Organiza o fluxo</strong>
-            <small>conecta leitura, regra e execução</small>
-          </div>
-
-          <section class="cta-shift-stage cta-shift-stage--after">
-            <div class="cta-stage-head">
-              <span class="cta-shift-label">Depois</span>
-              <span class="cta-stage-state">estruturado</span>
-            </div>
-            <div class="cta-shift-outcomes">
-              <article class="cta-shift-outcome">
-                <span class="cta-outcome-code">01</span>
-                <strong>Clareza</strong>
-                <span class="cta-outcome-note">leitura comum</span>
-              </article>
-
-              <article class="cta-shift-outcome">
-                <span class="cta-outcome-code">02</span>
-                <strong>Controle</strong>
-                <span class="cta-outcome-note">decisão segura</span>
-              </article>
-
-              <article class="cta-shift-outcome">
-                <span class="cta-outcome-code">03</span>
-                <strong>Rastreio</strong>
-                <span class="cta-outcome-note">histórico vivo</span>
-              </article>
-            </div>
-          </section>
-        </div>
-      </div>
-    </aside>
-  </section>
-</div>
-
-
-  </main>
-
-  <footer class="site-footer" id="site-footer" aria-labelledby="footer-brand-title">
-    <div class="footer-shell">
-      <div class="footer-editorial-line" aria-hidden="true">
-        <span>Estrutura, integração, continuidade</span>
-      </div>
-
-      <div class="footer-grid">
-        <section class="footer-brand" aria-labelledby="footer-brand-title">
-          <p class="footer-kicker">Do processo ao digital</p>
-          <h2 id="footer-brand-title" class="footer-brand-logo">
-            <a href="/index.html" class="footer-logo-link" aria-label="Página inicial da NIS">
-              <span class="footer-brand-mark" aria-hidden="true">
-                <img src="/static/logo.svg" alt="">
-              </span>
-            </a>
-          </h2>
-          <p class="footer-brand-lead">Clareza operacional com estrutura, integração e continuidade.</p>
-          <p class="footer-brand-copy">Estruturamos processos críticos, documentos, integrações e software sob medida para operações que precisam avançar com controle.</p>
-
-          <address class="footer-contact-grid" aria-label="Contato da NIS">
-            <a class="footer-contact-card" href="tel:+5547992064403">
-              <span>Telefone direto</span>
-              <strong>+55 (47) 99206-4403</strong>
-              <i aria-hidden="true"></i>
-            </a>
-            <a class="footer-contact-card" href="mailto:contato@nisconsultoria.com.br">
-              <span>E-mail institucional</span>
-              <strong>contato@nisconsultoria.com.br</strong>
-              <i aria-hidden="true"></i>
-            </a>
-          </address>
-        </section>
-
-        <nav class="footer-block footer-nav" aria-label="Navegação do rodapé">
-          <h3 class="footer-heading">Navegação</h3>
-          <ul class="footer-link-list">
-            
-            <li><a href="/index.html"><span>Início</span></a></li>
-            
-            <li><a href="/servicos.html"><span>Soluções</span></a></li>
-            
-            <li><a href="/processos.html"><span>Método</span></a></li>
-            
-            <li><a href="/contato.html"><span>Contato</span></a></li>
-            
-          </ul>
-        </nav>
-
-        <section class="footer-block footer-presence" aria-labelledby="footer-presence-title">
-          <h3 id="footer-presence-title" class="footer-heading">Presença</h3>
-          <ul class="footer-social-list">
-            
-            <li>
-              <a class="footer-social-link" href="https://www.linkedin.com/company/n-i-s-insights-solutions" target="_blank" rel="noopener">
-                <span class="footer-social-icon" aria-hidden="true">
-                  <img src="/static/icons/linkedin.svg" alt="">
-                </span>
-                <span class="footer-social-copy">
-                  <strong>LinkedIn</strong>
-                  <small>Leitura institucional</small>
-                </span>
-                <span class="footer-link-arrow" aria-hidden="true"></span>
-              </a>
-            </li>
-            
-            <li>
-              <a class="footer-social-link" href="https://wa.me/5547992064403" target="_blank" rel="noopener">
-                <span class="footer-social-icon" aria-hidden="true">
-                  <img src="/static/icons/whatsapp.svg" alt="">
-                </span>
-                <span class="footer-social-copy">
-                  <strong>WhatsApp</strong>
-                  <small>Canal de conversa</small>
-                </span>
-                <span class="footer-link-arrow" aria-hidden="true"></span>
-              </a>
-            </li>
-            
-          </ul>
-        </section>
-
-        <section class="footer-newsletter" aria-labelledby="footer-newsletter-title">
-          <div class="footer-newsletter-copy">
-            <h3 id="footer-newsletter-title" class="footer-heading">Fique por dentro</h3>
-            <p>Sinais curtos sobre processos, automação e clareza operacional.</p>
-          </div>
-
-          <form action="https://formspree.io/f/xknajwye" method="POST" class="footer-newsletter-form">
-            <label for="newsletter-email">E-mail profissional</label>
-            <div class="footer-newsletter-row">
-              <input type="email" id="newsletter-email" name="email" placeholder="nome@empresa.com.br" autocomplete="email" required>
-              <button type="submit">
-                <span>Receber</span>
-                <span class="footer-submit-arrow" aria-hidden="true"></span>
-              </button>
-            </div>
-            <p class="footer-newsletter-note">Sem ruído: apenas contexto aplicável à operação.</p>
-          </form>
-        </section>
-      </div>
-
-      <div class="footer-bottom">
-        <p>
-          <span>&copy; 2026 NIS</span>
-          <span>Processos, documentos, integrações e software sob medida.</span>
-        </p>
-        <button class="scroll-top" type="button" aria-label="Voltar ao topo" title="Voltar ao topo">
-          <span>Voltar ao topo</span>
-          <span class="scroll-top-icon" aria-hidden="true"></span>
-        </button>
-      </div>
-    </div>
-  </footer>
-
-  <script src="/static/script.js"></script>
-
-</body>
-</html>
+<section class="section dark home-services"><div class="wrap">
+  <div class="heading"><div><div class="kicker">Serviços NIS</div><h2>Precisa de algo sob medida?</h2></div><p>Para comércio, serviços, logística e indústria: entendemos sua rotina e desenvolvemos o que ela precisa.</p></div>
+  <div class="home-service-links"><a tabindex="0" href="/servicos.html#processos">Automação de tarefas <span aria-hidden="true">↗</span></a><a tabindex="0" href="/servicos.html#integracoes">Integração de sistemas <span aria-hidden="true">↗</span></a><a tabindex="0" href="/servicos.html#documentos">Gestão documental <span aria-hidden="true">↗</span></a><a tabindex="0" href="/servicos.html#sob-medida">Software sob medida <span aria-hidden="true">↗</span></a></div>
+</div></section>
+<section class="section faq-section"><div class="wrap faq-layout">
+  <div><div class="kicker">Antes de decidir</div><h2 class="display">Converse com quem desenvolve.</h2><p class="lead">Conheça a NIS e <a tabindex="0" class="plain" href="/processos.html">como trabalhamos ↗</a></p></div>
+  <div class="faq-list"><details><summary>Como conheço os produtos?<span aria-hidden="true">+</span></summary><p>Solicite uma demonstração do Tramita ou registre interesse no Ordume e na Elotria, que estão em desenvolvimento.</p></details><details><summary>Vocês atendem empresas pequenas?<span aria-hidden="true">+</span></summary><p>Sim. Avaliamos a rotina e a necessidade de empresas de diferentes portes.</p></details><details><summary>Preciso trocar meus sistemas?<span aria-hidden="true">+</span></summary><p>Não necessariamente. Podemos avaliar integrações e melhorias nas ferramentas existentes.</p></details><details class="faq-more"><summary>Mais perguntas<span aria-hidden="true">+</span></summary><div class="faq-more-list"><details><summary>Como funciona a demonstração?<span aria-hidden="true">+</span></summary><p>A equipe apresenta o Tramita e conversa com você sobre sua rotina e as possibilidades de uso.</p></details><details><summary>Todos os produtos estão disponíveis?<span aria-hidden="true">+</span></summary><p>O Tramita pode ser apresentado. Ordume está em desenvolvimento e Elotria em breve; confirme os detalhes com a equipe.</p></details><details><summary>Vocês criam soluções sob medida?<span aria-hidden="true">+</span></summary><p>Sim. Podemos avaliar automações, integrações e software para uma necessidade específica.</p></details><details><summary>Como acontece o primeiro contato?<span aria-hidden="true">+</span></summary><p>Conte sua necessidade pelo WhatsApp ou e-mail; a equipe conversa com você sobre os próximos passos.</p></details></div></details></div>
+</div></section>
+<section class="section-short commercial-section"><div class="wrap"><div class="cta commercial-cta">
+  <div class="commercial-copy"><div class="kicker">Converse com a NIS</div><h2>Vamos encontrar a solução certa para sua empresa?</h2><p>Conte o que precisa melhorar e conheça as possibilidades.</p>
+    <div class="actions"><a tabindex="0" class="btn btn-light" href="https://wa.me/5547992064403?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20minha%20empresa.">Conversar pelo WhatsApp <span aria-hidden="true">↗</span></a><a tabindex="0" class="btn btn-outline" href="/produtos.html">Ver nossos produtos <span aria-hidden="true">↗</span></a></div>
+  </div>
+  <svg class="commercial-mark" viewBox="0 0 300 250" aria-hidden="true">
+    <g class="commercial-orbits" fill="none" stroke="#85d9fc" stroke-opacity=".5"><ellipse cx="150" cy="125" rx="130" ry="58" transform="rotate(-30 150 125)"/><ellipse cx="150" cy="125" rx="112" ry="84" transform="rotate(34 150 125)"/><ellipse cx="150" cy="125" rx="95" ry="105" transform="rotate(-15 150 125)"/></g>
+    <g transform="rotate(-30 150 125)"><g transform="translate(20 125)"><circle class="commercial-energy" r="3" fill="#69e3ff"><animateMotion data-commercial-motion begin="indefinite" dur="18s" repeatCount="indefinite" path="M0 0 a130 58 0 1 1 260 0 a130 58 0 1 1 -260 0"/></circle></g></g>
+    <g transform="rotate(34 150 125)"><g transform="translate(38 125)"><circle class="commercial-energy" r="2.5" fill="#a99bff"><animateMotion data-commercial-motion begin="indefinite" dur="23s" repeatCount="indefinite" path="M0 0 a112 84 0 1 1 224 0 a112 84 0 1 1 -224 0"/></circle></g></g>
+  </svg>
+</div></div></section>
+</main><footer class="footer"><div class="wrap"><div class="footer-grid"><div><img src="/static/v3/nis-lockup-light.svg" alt="NIS" width="1253" height="438"><p>Negócios, inovação &amp; soluções.</p><p>Tecnologia para empresas que querem evoluir.</p></div><div><h2>Explore</h2><a tabindex="0" href="/index.html">Início</a><a tabindex="0" href="/produtos.html">Produtos</a><a tabindex="0" href="/servicos.html">Serviços</a><a tabindex="0" href="/processos.html">Como trabalhamos</a><a tabindex="0" href="/contato.html">Contato</a><a tabindex="0" href="/gestao-documental.html">Gestão documental</a><a tabindex="0" href="/erp-para-comercio.html">ERP para comércio</a><a tabindex="0" href="/automacao-de-processos.html">Automação de processos</a></div><div><h2>Fale com a NIS</h2><a tabindex="0" href="https://wa.me/5547992064403">WhatsApp: +55 (47) 99206-4403</a><a tabindex="0" href="mailto:contato@nisconsultoria.com.br">contato@nisconsultoria.com.br</a><a tabindex="0" href="https://www.linkedin.com/company/n-i-s-insights-solutions">LinkedIn</a></div></div><div class="footer-bottom"><span>© 2026 NIS. Todos os direitos reservados.</span><span>Da informação ao futuro.</span></div></div></footer></body></html>

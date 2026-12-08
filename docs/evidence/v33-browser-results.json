@@ -1,0 +1,32 @@
+[
+  {
+    "engine": "chromium",
+    "version": "158.0.8127.108",
+    "total": 88,
+    "passed": 88,
+    "failed": 0,
+    "failures": [],
+    "errors": [],
+    "matrix": 66
+  },
+  {
+    "engine": "firefox",
+    "version": "159.0",
+    "total": 88,
+    "passed": 88,
+    "failed": 0,
+    "failures": [],
+    "errors": [],
+    "matrix": 66
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "total": 88,
+    "passed": 88,
+    "failed": 0,
+    "failures": [],
+    "errors": [],
+    "matrix": 66
+  }
+]

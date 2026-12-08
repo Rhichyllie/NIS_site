@@ -1,0 +1,18 @@
+<script>
+(() => {
+  const nav = document.querySelector('.nav');
+  const toggle = document.querySelector('.menu');
+  const links = document.getElementById('nav-links');
+  if (!nav || !toggle || !links) return;
+  nav.classList.add('has-menu');
+  const close = () => { links.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); };
+  toggle.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  links.addEventListener('click', event => { if (event.target.closest('a')) close(); });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && links.classList.contains('open')) { close(); toggle.focus(); }
+  });
+})();
+</script>

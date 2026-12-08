@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="222 222 541 312">
+<defs>
+  <linearGradient id="gradNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#0A2E63"/>
+    <stop offset="100%" stop-color="#061B3F"/>
+  </linearGradient>
+  <linearGradient id="gradMain" x1="15%" y1="0%" x2="65%" y2="100%">
+    <stop offset="0%" stop-color="#0B73BE"/>
+    <stop offset="46%" stop-color="#14538E"/>
+    <stop offset="61%" stop-color="#0AAEAD"/>
+    <stop offset="100%" stop-color="#0CC4C0"/>
+  </linearGradient>
+  <linearGradient id="gradBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#0B73BE"/>
+    <stop offset="100%" stop-color="#14538E"/>
+  </linearGradient>
+  <linearGradient id="gradTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#0AAEAD"/>
+    <stop offset="100%" stop-color="#0CC4C0"/>
+  </linearGradient>
+</defs>
+<path d="M 273.0 365.0 L 274.0 367.0 L 350.0 367.0 L 363.0 364.0 L 373.0 359.0 L 384.0 349.0 L 427.0 292.0 L 436.0 283.0 L 449.0 277.0 L 715.0 276.0 L 725.0 269.0 L 754.0 230.0 L 463.0 230.0 L 453.0 232.0 L 438.0 239.0 L 425.0 251.0 L 395.0 292.0 L 376.0 314.0 L 358.0 322.0 L 316.0 322.0 L 309.0 324.0 L 297.0 332.0 Z" fill="url(#gradNavy)"/><path d="M 540.0 318.0 L 456.0 317.0 L 439.0 322.0 L 419.0 338.0 L 382.0 386.0 L 370.0 398.0 L 351.0 405.0 L 267.0 406.0 L 251.0 418.0 L 230.0 448.0 L 354.0 448.0 L 372.0 439.0 L 382.0 429.0 L 422.0 377.0 L 434.0 367.0 L 453.0 362.0 L 506.0 362.0 L 507.0 424.0 L 449.0 425.0 L 427.0 432.0 L 413.0 444.0 L 351.0 525.0 L 386.0 525.0 L 416.0 485.0 L 423.0 478.0 L 435.0 472.0 L 445.0 470.0 L 540.0 470.0 Z" fill="url(#gradMain)"/><path d="M 583.0 402.0 L 614.0 362.0 L 615.0 363.0 L 616.0 362.0 L 683.0 362.0 L 688.0 359.0 L 720.0 317.0 L 584.0 317.0 L 583.0 318.0 Z" fill="url(#gradBlue)"/><path d="M 562.0 470.0 L 611.0 470.0 L 615.0 468.0 L 648.0 427.0 L 648.0 425.0 L 591.0 425.0 L 583.0 428.0 L 569.0 456.0 L 567.0 458.0 Z" fill="url(#gradTeal)"/></svg>

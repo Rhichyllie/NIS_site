@@ -1,0 +1,674 @@
+{
+  "browser": "158.0.8127.108",
+  "axe": "4.11.0",
+  "audits": [
+    {
+      "page": "index.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "page": "produtos.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".art-label"
+            ],
+            [
+              ".tramita > .visual-no"
+            ],
+            [
+              ".ordume > .visual-no"
+            ],
+            [
+              ".elotria > .visual-no"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "page": "tramita.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".wrap > div > .kicker"
+            ],
+            [
+              "h1"
+            ],
+            [
+              ".page-hero > .wrap > div > p"
+            ],
+            [
+              ".btn-blue"
+            ],
+            [
+              ".btn-outline"
+            ],
+            [
+              ".scene-top > span"
+            ],
+            [
+              "li:nth-child(1)"
+            ],
+            [
+              "li:nth-child(2)"
+            ],
+            [
+              "li:nth-child(3)"
+            ],
+            [
+              "li:nth-child(4)"
+            ],
+            [
+              "figcaption"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "page": "ordume.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".wrap > div > .kicker"
+            ],
+            [
+              "h1"
+            ],
+            [
+              ".page-hero > .wrap > div > p"
+            ],
+            [
+              ".btn-blue"
+            ],
+            [
+              ".btn-outline"
+            ],
+            [
+              ".scene-top > span"
+            ],
+            [
+              ".scene-overline"
+            ],
+            [
+              "strong"
+            ],
+            [
+              "li:nth-child(1)"
+            ],
+            [
+              "li:nth-child(2)"
+            ],
+            [
+              "li:nth-child(3)"
+            ],
+            [
+              "figcaption"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "page": "elotria.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".wrap > div > .kicker"
+            ],
+            [
+              "h1"
+            ],
+            [
+              ".page-hero > .wrap > div > p"
+            ],
+            [
+              ".btn-blue"
+            ],
+            [
+              ".btn-outline"
+            ],
+            [
+              ".scene-top > span"
+            ],
+            [
+              "li:nth-child(1)"
+            ],
+            [
+              "li:nth-child(2)"
+            ],
+            [
+              "li:nth-child(3)"
+            ],
+            [
+              "figcaption"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "page": "servicos.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              "text[x=\"30\"][y=\"99\"]"
+            ],
+            [
+              "text[x=\"392\"][y=\"99\"]"
+            ],
+            [
+              "text[x=\"30\"][y=\"289\"]"
+            ],
+            [
+              "text[x=\"392\"][y=\"289\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "page": "processos.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              "text[x=\"67\"][y=\"246\"]"
+            ],
+            [
+              "text[y=\"151\"]"
+            ],
+            [
+              "text[x=\"453\"][y=\"246\"]"
+            ],
+            [
+              "text[x=\"67\"][y=\"300\"]"
+            ],
+            [
+              "text[y=\"76\"]"
+            ],
+            [
+              "text[x=\"453\"][y=\"300\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "page": "contato.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              "text[x=\"49\"]"
+            ],
+            [
+              "text[x=\"405\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "page": "gestao-documental.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "page": "erp-para-comercio.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "page": "automacao-de-processos.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "page": "index.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "page": "produtos.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".art-label"
+            ],
+            [
+              ".tramita > .visual-no"
+            ],
+            [
+              ".ordume > .visual-no"
+            ],
+            [
+              ".elotria > .visual-no"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "page": "tramita.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".wrap > div > .kicker"
+            ],
+            [
+              "h1"
+            ],
+            [
+              ".page-hero > .wrap > div > p"
+            ],
+            [
+              ".btn-blue"
+            ],
+            [
+              ".btn-outline"
+            ],
+            [
+              ".scene-top > span"
+            ],
+            [
+              "li:nth-child(1)"
+            ],
+            [
+              "li:nth-child(2)"
+            ],
+            [
+              "li:nth-child(3)"
+            ],
+            [
+              "li:nth-child(4)"
+            ],
+            [
+              "figcaption"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "page": "ordume.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".wrap > div > .kicker"
+            ],
+            [
+              "h1"
+            ],
+            [
+              ".page-hero > .wrap > div > p"
+            ],
+            [
+              ".btn-blue"
+            ],
+            [
+              ".btn-outline"
+            ],
+            [
+              ".scene-top > span"
+            ],
+            [
+              ".scene-overline"
+            ],
+            [
+              "strong"
+            ],
+            [
+              "li:nth-child(1)"
+            ],
+            [
+              "li:nth-child(2)"
+            ],
+            [
+              "li:nth-child(3)"
+            ],
+            [
+              "figcaption"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "page": "elotria.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".wrap > div > .kicker"
+            ],
+            [
+              "h1"
+            ],
+            [
+              ".page-hero > .wrap > div > p"
+            ],
+            [
+              ".btn-blue"
+            ],
+            [
+              ".btn-outline"
+            ],
+            [
+              ".scene-top > span"
+            ],
+            [
+              "li:nth-child(1)"
+            ],
+            [
+              "li:nth-child(2)"
+            ],
+            [
+              "li:nth-child(3)"
+            ],
+            [
+              "figcaption"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "page": "servicos.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              "text[x=\"30\"][y=\"99\"]"
+            ],
+            [
+              "text[x=\"392\"][y=\"99\"]"
+            ],
+            [
+              "text[x=\"30\"][y=\"289\"]"
+            ],
+            [
+              "text[x=\"392\"][y=\"289\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "page": "processos.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              "text[x=\"67\"][y=\"246\"]"
+            ],
+            [
+              "text[y=\"151\"]"
+            ],
+            [
+              "text[x=\"453\"][y=\"246\"]"
+            ],
+            [
+              "text[x=\"67\"][y=\"300\"]"
+            ],
+            [
+              "text[y=\"76\"]"
+            ],
+            [
+              "text[x=\"453\"][y=\"300\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "page": "contato.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              "text[x=\"49\"]"
+            ],
+            [
+              "text[x=\"405\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "page": "gestao-documental.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "page": "erp-para-comercio.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "page": "automacao-de-processos.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "page": "index.html#faq-expanded",
+      "width": 390,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "page": "index.html#faq-expanded",
+      "width": 1440,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "page": "index.html#menu-expanded",
+      "width": 390,
+      "violations": [],
+      "incomplete": []
+    }
+  ],
+  "reflow": [
+    {
+      "page": "index.html",
+      "width": 720,
+      "scroll": 720,
+      "h1": true,
+      "links": 21,
+      "passed": true
+    },
+    {
+      "page": "produtos.html",
+      "width": 720,
+      "scroll": 720,
+      "h1": true,
+      "links": 5,
+      "passed": true
+    },
+    {
+      "page": "tramita.html",
+      "width": 720,
+      "scroll": 720,
+      "h1": true,
+      "links": 3,
+      "passed": true
+    },
+    {
+      "page": "ordume.html",
+      "width": 720,
+      "scroll": 720,
+      "h1": true,
+      "links": 3,
+      "passed": true
+    },
+    {
+      "page": "elotria.html",
+      "width": 720,
+      "scroll": 720,
+      "h1": true,
+      "links": 3,
+      "passed": true
+    },
+    {
+      "page": "servicos.html",
+      "width": 720,
+      "scroll": 720,
+      "h1": true,
+      "links": 3,
+      "passed": true
+    },
+    {
+      "page": "processos.html",
+      "width": 720,
+      "scroll": 720,
+      "h1": true,
+      "links": 2,
+      "passed": true
+    },
+    {
+      "page": "contato.html",
+      "width": 720,
+      "scroll": 720,
+      "h1": true,
+      "links": 4,
+      "passed": true
+    },
+    {
+      "page": "gestao-documental.html",
+      "width": 720,
+      "scroll": 720,
+      "h1": true,
+      "links": 3,
+      "passed": true
+    },
+    {
+      "page": "erp-para-comercio.html",
+      "width": 720,
+      "scroll": 720,
+      "h1": true,
+      "links": 3,
+      "passed": true
+    },
+    {
+      "page": "automacao-de-processos.html",
+      "width": 720,
+      "scroll": 720,
+      "h1": true,
+      "links": 3,
+      "passed": true
+    }
+  ],
+  "contrastSamples": [
+    {
+      "label": "hero label",
+      "foreground": "#a6bdd3",
+      "background": "#102033",
+      "ratio": 8.49
+    },
+    {
+      "label": "hero label, lightest glow estimate",
+      "foreground": "#a6bdd3",
+      "background": "#153263",
+      "ratio": 6.5
+    },
+    {
+      "label": "Tramita visual label",
+      "foreground": "#456078",
+      "background": "#c2e5ea",
+      "ratio": 4.91
+    },
+    {
+      "label": "Tramita visual label edge",
+      "foreground": "#456078",
+      "background": "#d5e1ee",
+      "ratio": 4.95
+    },
+    {
+      "label": "Ordume visual label",
+      "foreground": "#456078",
+      "background": "#e4dfd5",
+      "ratio": 4.95
+    },
+    {
+      "label": "Elotria visual label",
+      "foreground": "#aeb5c0",
+      "background": "#0b0d12",
+      "ratio": 9.41
+    },
+    {
+      "label": "Ordume primary button",
+      "foreground": "#13110e",
+      "background": "#c4893a",
+      "ratio": 6.27
+    },
+    {
+      "label": "Elotria primary button",
+      "foreground": "#0b0d12",
+      "background": "#00d6b4",
+      "ratio": 10.44
+    }
+  ]
+}
