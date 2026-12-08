@@ -1,20 +1,4 @@
 (() => {
-  const nav = document.querySelector('.nav');
-  const toggle = document.querySelector('.menu');
-  const links = document.getElementById('nav-links');
-  if (nav && toggle && links) {
-    nav.classList.add('has-menu');
-    const close = () => { links.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); };
-    toggle.addEventListener('click', () => {
-      const open = links.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', String(open));
-    });
-    links.addEventListener('click', e => { if (e.target.closest('a')) close(); });
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape' && links.classList.contains('open')) { close(); toggle.focus(); }
-    });
-  }
-
   const header = document.querySelector('.site-header');
   if (header) {
     let scrolled = window.scrollY > 18;
