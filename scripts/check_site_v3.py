@@ -39,6 +39,11 @@ for name, page in parsed.items():
         assert (ROOT / target).is_file(), (name, link)
         if u.fragment and target in parsed:
             assert u.fragment in parsed[target].ids, (name, link)
-for f in (ROOT / "static/v3").iterdir():
-    assert f.read_bytes() == (Path("static/v3") / f.name).read_bytes(), f
-print(f"PASS: {len(parsed)} pages; internal links, headings, fragments and V3 asset parity.")
+source_static = Path("static")
+published_static = ROOT / "static"
+source_files = {p.relative_to(source_static) for p in source_static.rglob("*") if p.is_file()}
+published_files = {p.relative_to(published_static) for p in published_static.rglob("*") if p.is_file()}
+assert source_files == published_files, f"static file mismatch: {source_files ^ published_files}"
+for relative in source_files:
+    assert (source_static / relative).read_bytes() == (published_static / relative).read_bytes(), relative
+print(f"PASS: {len(parsed)} pages; internal links, headings, fragments and {len(source_files)} static assets in parity.")

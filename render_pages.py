@@ -17,14 +17,16 @@ PAGES = [
     "contato.html"
 ]
 OUTPUT_DIR.mkdir(exist_ok=True)
-env = Environment(loader=FileSystemLoader(TEMPLATE_DIR), autoescape=select_autoescape(["html"]))
+env = Environment(loader=FileSystemLoader(TEMPLATE_DIR), autoescape=select_autoescape(["html"]), keep_trailing_newline=True)
 env.globals["url_for"] = lambda endpoint, filename="": f"/static/{filename}" if endpoint == "static" else ""
 for stale_page in OUTPUT_DIR.glob("*.html"):
     if stale_page.name not in PAGES:
         stale_page.unlink()
 for page in PAGES:
     html = env.get_template(page).render()
-    (OUTPUT_DIR / page).write_text(html, encoding="utf-8")
+    # Consistent output on Windows and Unix, regardless of the host newline.
+    with (OUTPUT_DIR / page).open("w", encoding="utf-8", newline="\n") as output:
+        output.write(html)
     print(f"[OK] {page}")
 if PUBLIC_STATIC_DIR.exists():
     shutil.rmtree(PUBLIC_STATIC_DIR)
