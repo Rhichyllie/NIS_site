@@ -28,7 +28,7 @@ const paths = ['index.html','produtos.html','tramita.html','ordume.html','elotri
     reflow.push({page:name, ...state, passed:state.scroll <= state.width + 1 && state.h1 && state.links > 0});
   }
   await page.goto('http://127.0.0.1:8765/index.html');
-  await page.screenshot({path:path.join(__dirname,'..','docs','evidence','v33-reflow-200.png'),animations:'disabled'});
+  await page.screenshot({path:path.join(__dirname,'..','docs','evidence','v34-reflow-200.png'),animations:'disabled'});
   const luminance = hex => {
     const rgb = [1,3,5].map(i => parseInt(hex.slice(i,i+2),16)/255).map(v => v <= .04045 ? v/12.92 : ((v+.055)/1.055)**2.4);
     return .2126*rgb[0]+.7152*rgb[1]+.0722*rgb[2];
@@ -36,7 +36,7 @@ const paths = ['index.html','produtos.html','tramita.html','ordume.html','elotri
   const pairs = [['hero label','#a6bdd3','#102033'],['hero label, lightest glow estimate','#a6bdd3','#153263'],['Tramita visual label','#456078','#c2e5ea'],['Tramita visual label edge','#456078','#d5e1ee'],['Ordume visual label','#456078','#e4dfd5'],['Elotria visual label','#aeb5c0','#0b0d12']];
   const contrastSamples = pairs.map(([label,foreground,background]) => {const a=luminance(foreground),b=luminance(background);return {label,foreground,background,ratio:Number(((Math.max(a,b)+.05)/(Math.min(a,b)+.05)).toFixed(2))};});
   const summary = {browser:browser.version(), axe:require(path.join(process.env.NIS_AXE_MODULE || '@axe-core/playwright','package.json')).version, audits, reflow, contrastSamples};
-  fs.writeFileSync(path.join(__dirname,'..','docs','evidence','v33-accessibility.json'), JSON.stringify(summary,null,2)+'\n');
+  fs.writeFileSync(path.join(__dirname,'..','docs','evidence','v34-accessibility.json'), JSON.stringify(summary,null,2)+'\n');
   await browser.close();
   const violations = audits.reduce((sum,item)=>sum+item.violations.length,0);
   const reflowFailures = reflow.filter(item=>!item.passed).length;

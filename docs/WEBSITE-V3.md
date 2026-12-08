@@ -44,3 +44,9 @@ O hero usa a direção Travessia, escolhida após três estudos registrados no [
 A pesquisa dos repositórios em dezembro de 2026 encontrou capturas de engenharia e um arquivo de wordmark do Tramita, assets de marca do Ordume e a identidade Continuum da Elotria. Não foi comprovada a aprovação do wordmark Tramita para esta aplicação nem encontrada autorização para publicar as capturas como material comercial; nenhum deles foi substituído ou copiado para o site. O repositório Elotria confirma fase documental em revisão, sem aplicação executável. As issues #3 e #4 continuam abertas para masters e demonstrações aprovadas.
 
 O seletor mantém links por necessidade, CTAs com contexto e fallback sem JavaScript. A seção institucional usa nome e canais já documentados pela NIS, sem depoimentos, clientes ou métricas inventados. A avaliação de GSAP e a gramática nativa constam em [MOTION-DESIGN.md](MOTION-DESIGN.md).
+
+## V3.4 — Commercial Refinement
+
+A issue [#10](https://github.com/Rhichyllie/NIS_site/issues/10) registra a revisão humana da V3.3. A homepage foi reduzida para hero, showcase, seletor, serviços e segmentos, FAQ e contato; as rotas e o rodapé permanecem. O símbolo e órbitas da página de produtos fundamentam a nova abertura. Os componentes de produto preservam marcas e status; as ilustrações substituídas são explicitamente conceituais.
+
+O seletor foi alinhado nos quatro estados e o CTA compartilhado em templates/_commercial-cta.html recebe título, apoio, destino e rótulo por página. A página de serviços responde a quatro problemas comuns; contato continua preparando a mensagem no navegador, sem envio automático. A página aprovada de produtos mantém sua composição, com apenas o CTA final trocado. Método de medição, capturas e testes estão em [QUALITY-REPORT.md](QUALITY-REPORT.md).

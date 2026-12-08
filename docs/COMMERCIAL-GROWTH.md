@@ -29,3 +29,9 @@ Elotria ou CRM poderão receber o funil no futuro após definição de integraç
 ## Evolução V3.3
 
 As histórias dos produtos apresentam uma tarefa compreensível e um CTA de interesse ou demonstração ao lado do link de detalhes. Comércio, serviços, logística e indústria também apontam para páginas relacionadas a suas necessidades. A seção institucional identifica a NIS e seus canais já divulgados, sem números, clientes ou depoimentos não comprovados. As imagens dos produtos permanecem diagramas conceituais: não registram eventos nem representam telas operacionais.
+
+## V3.4 — caminho comercial mais curto
+
+Na homepage, os produtos aparecem imediatamente após o hero, seguidos do seletor, serviços por necessidade e dúvidas essenciais. Os demais conteúdos e as três páginas de intenção mantêm suas rotas. O botão principal da homepage leva diretamente ao WhatsApp com texto genérico revisável; os CTAs de produto e serviço levam ao formulário com o interesse pré-selecionado. O componente compartilhado permite ajustar a proposta por página sem repetir o mesmo convite.
+
+O formulário continua local e sem persistência. A abertura do WhatsApp não envia a mensagem nem prova que a equipe recebeu uma conversa. Ordume segue em desenvolvimento e Elotria em breve: demonstração é oferecida para Tramita, enquanto os outros dois produtos recebem registro de interesse. Não foi ativado rastreamento nem CRM.

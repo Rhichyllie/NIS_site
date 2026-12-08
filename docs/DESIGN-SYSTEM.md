@@ -28,3 +28,9 @@ Os três estudos foram produzidos em HTML/SVG, com a mesma escala, e podem ser r
 1. [Eixos de fluxo](evidence/v33-study-a.png): faixas paralelas e cruzamentos técnicos ao lado da chamada. Tem boa leitura, mas oferece pouca profundidade e se aproxima mais de um grafismo plano.
 2. [Corte arquitetônico](evidence/v33-study-b.png): plano escuro de um lado e tipografia em superfície clara do outro, com volume isométrico central. É preciso e contrastante, porém o volume fechado comunica menos a passagem da informação.
 3. [Travessia](evidence/v33-study-c.png): planos diagonais em profundidade atravessados por conexões, composição escura assimétrica e texto editorial independente. Escolhido por unir fluxo e precisão, ser identificável sem depender do logotipo e permitir movimento de entrada discreto. O desenho final deve manter os textos e CTAs sempre legíveis, funcionar estaticamente e não alterar o SVG institucional.
+
+## V3.4 — refinamento após avaliação do proprietário
+
+A avaliação humana rejeitou os planos da Travessia e aprovou o símbolo com órbitas da página de produtos. A homepage agora reaproveita o arquivo nis-symbol.svg existente, sem redesenhá-lo, e a mesma geometria orbital em escala maior, com luz contida e texto independente. A disponibilidade do master institucional continua na issue #3; o SVG atual não é apresentado como master confirmado.
+
+O showcase alternado, o documento do Tramita e o rodapé foram preservados. Os novos diagramas Ordume (compra, estoque, venda) e Elotria (conversa, catálogo, pedido) são conceituais e mantêm seus SVGs de marca e estados comerciais. O seletor usa uma grade consistente e o convite final é um único componente compartilhado com conteúdo contextual. Ver comparações em [QUALITY-REPORT.md](QUALITY-REPORT.md).

@@ -35,3 +35,9 @@ Antes de qualquer dependência futura: fixar versão, verificar licença comerci
 Foi inspecionado o pacote oficial **GSAP 3.15.1**, sob a [licença padrão](https://gsap.com/community/standard-license/), que permite o uso considerado aqui e contém restrições específicas para ferramentas de criação visual concorrentes. Os arquivos distribuídos `gsap.min.js` e `ScrollTrigger.min.js` mediram respectivamente 73.357 e 44.683 bytes, ou 28.448 e 17.991 bytes em gzip local (sem tree-shaking). [ScrollTrigger](https://gsap.com/docs/v3/Plugins/ScrollTrigger/) seria útil para linhas do tempo e sincronizações complexas, com configuração de preferências e limpeza por `gsap.matchMedia`.
 
 Para três revelações independentes e um hero curto, CSS/SVG, `IntersectionObserver` e Web Animations resolvem o comportamento sem acrescentar esse custo de download ou dependência. Nenhuma biblioteca de motion foi incluída em produção. Essa é uma decisão para o escopo atual, não uma afirmação de que GSAP seria sempre mais lento. Reavaliar com uma necessidade concreta e orçamento medido.
+
+## V3.4 — órbitas e estados comerciais
+
+O proprietário rejeitou a composição Travessia descrita acima; ela é mantida neste documento como histórico. O hero atual usa o símbolo existente da NIS e três elipses relacionadas à composição aprovada da página de produtos. Pontos percorrem essas elipses em SVG, em até duas voltas; o deslocamento por ponteiro é limitado a 8 px horizontalmente e 6 px verticalmente. Em mobile, sem JavaScript, sem suporte ou com movimento reduzido os pontos ficam estáticos. Ao mudar a preferência, o movimento é interrompido. Não há dependência de runtime adicional nem rolagem controlada.
+
+O seletor conserva a troca discreta iniciada pela escolha, links por hash e todos os resultados sem JavaScript. As linhas das ilustrações representam sequências conceituais, não processamento real; produtos, descrições, status e CTAs nunca dependem da animação.

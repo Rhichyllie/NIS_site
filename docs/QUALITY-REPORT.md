@@ -66,3 +66,61 @@ O CSS e JS ativos medem 32.389 e 5.358 bytes (8.185 e 1.962 bytes em gzip local)
 [Hero V3.2 desktop](evidence/v33-before-desktop.png) · [Hero V3.3 desktop](evidence/v33-after-desktop.png) · [V3.2 mobile](evidence/v33-before-mobile.png) · [V3.3 mobile](evidence/v33-after-mobile.png) · [página V3.3 completa](evidence/v33-after-full.png) · [Ordume V3.3](evidence/v33-after-ordume.png). Os três estudos estão em [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md).
 
 As capturas encontradas no repositório Tramita são evidências de engenharia, sem aprovação identificada para publicação comercial; não foram incorporadas. Permanecem abertas as confirmações de masters, demonstrações reais, oferta comercial e revisão visual autenticada do preview nas issues #2–#9. A V3.3 é candidata para revisão humana, não autorização de produção.
+
+## V3.4 — Commercial Refinement
+
+Baseline: commit 2b592d69a68a48494dfc3a24d149ca9f651b4b0a, checkout limpo na branch de trabalho. As alterações atendem à revisão registrada na [#10](https://github.com/Rhichyllie/NIS_site/issues/10); a conclusão depende da avaliação humana. Nenhum SVG original de marca, rota, configuração de produção ou rodapé foi substituído.
+
+### Extensão e posição dos produtos
+
+O script [homepage-metrics.cjs](../scripts/homepage-metrics.cjs) usa Chrome, viewport 1440 × 900, movimento reduzido e estado inicial com JavaScript. Conta palavras pelo segmentador pt-BR do navegador: o texto renderizado de body e main inclui o conteúdo abaixo da dobra, mas exclui respostas de FAQ fechadas, resultados não selecionados, scripts, estilos e fallback noscript. A primeira dobra é contada pelos retângulos das palavras que intersectam o viewport; não é uma métrica de leitura ou engajamento.
+
+| Medida | [V3.3](evidence/v34-home-baseline.json) | [V3.4](evidence/v34-home-final.json) | Variação |
+| --- | ---: | ---: | ---: |
+| Palavras no body inicialmente renderizado | 763 | 344 | −54,9% |
+| Palavras no conteúdo principal | 701 | 282 | −59,8% |
+| Palavras na primeira dobra | 58 | 43 | −25,9% |
+| Seções principais, incluindo hero | 10 | 6 | −40% |
+| Início da seção de produtos | 2.262 px / 2,51 telas | 757 px / 0,84 tela | −66,5% em pixels |
+| Altura total da página | 8.034 px | 5.288 px | −34,2% |
+
+### Testes funcionais e acessibilidade
+
+- Instalação de requirements, renderização e verificador: executados com Python 3.12.6/Jinja 3.1.6. O verificador passou em 11 páginas e 30 assets, com links, fragmentos, metadados, sitemap e paridade.
+- [Playwright](evidence/v34-browser-results.json): 93/93 verificações em cada motor Chromium 158, Firefox 159 e WebKit 27.2; 66 combinações de página e largura por motor (360, 390, 768, 1024, 1440 e 1920 px). Inclui teclado no seletor, menu, FAQ, hash, ausência de overflow, CTA contextual, movimento orbital e preferência reduzida, fallback sem JS e erros locais.
+- [Auditoria comercial](evidence/v34-commercial-audit.json): 32/32, incluindo os nove CTAs compartilhados nas demais páginas, o CTA da homepage, contexto no formulário, caracteres especiais, alinhamento dos quatro estados em 360, 390 e 1440 px e fallback. Os destinos WhatsApp foram interceptados; nenhuma mensagem foi enviada.
+- [axe-core 4.11](evidence/v34-accessibility.json): 22 auditorias das 11 páginas em 390 e 1440 px, sem violações automáticas. Oito retornaram verificação de contraste inconclusiva em elementos de arte/gradiente; as amostras de cores documentadas no arquivo variam de 4,91:1 a 9,41:1 e não substituem inspeção humana de todos os estados.
+- Reflow equivalente a uma janela de 1440 px em zoom de 200%: 11/11 páginas sem overflow em viewport CSS de 720 px. Isso não é um teste do controle de zoom real do navegador. O [teste do atalho](evidence/v34-zoom-probe.json) no Chrome headless não alterou o zoom; ele não foi considerado aprovado. Leitor de tela, zoom real, dispositivos físicos e revisão humana de contraste permanecem na #2.
+
+### Comparação visual
+
+Capturas reais com Chrome local e movimento reduzido; a referência V3.3 foi servida do commit baseline:
+
+| Área | V3.3 | V3.4 |
+| --- | --- | --- |
+| Hero desktop | [antes](evidence/v34-comparison-before-hero-desktop.png) | [depois](evidence/v34-after-hero-desktop.png) |
+| Hero mobile completo | [antes](evidence/v34-comparison-before-hero-mobile-full.png) | [depois](evidence/v34-after-hero-mobile-full.png) |
+| Produtos | [antes](evidence/v34-comparison-before-product-showcase.png) | [depois](evidence/v34-after-product-showcase.png) |
+| Seletor | [antes](evidence/v34-comparison-before-selector-full.png) | [depois](evidence/v34-after-selector-full.png) |
+| CTA comercial | [antes](evidence/v34-comparison-before-cta-full.png) | [depois](evidence/v34-after-cta-full.png) |
+| Serviços | [antes](evidence/v34-comparison-before-services-detail.png) | [depois](evidence/v34-after-services-detail.png) |
+| Formulário de contato | [antes](evidence/v34-comparison-before-contact-form.png) | [depois](evidence/v34-after-contact-form.png) |
+| Homepage integral | [antes](evidence/v34-comparison-before-home-full.png) | [depois](evidence/v34-after-home-full.png) |
+
+Os arquivos visuais são capturas de implementação; as cenas de produto são diagramas conceituais, não telas reais.
+
+### Lighthouse local
+
+Lighthouse 13.7.0, Chrome headless 158, homepage em servidor Python local. Valores de laboratório, sem CDN ou rede real; podem variar com a carga da máquina. Categorias na ordem Performance / Accessibility / Best Practices / SEO.
+
+| Execução | Categorias | LCP | CLS | TBT |
+| --- | --- | ---: | ---: | ---: |
+| [Mobile final 1](evidence/v34-mobile-lighthouse-final-1.json) | 100 / 100 / 100 / 100 | 1,13 s | 0 | 5 ms |
+| [Mobile final 2](evidence/v34-mobile-lighthouse-final-2.json) | 100 / 100 / 100 / 100 | 1,13 s | 0 | 0 ms |
+| [Desktop final](evidence/v34-desktop-lighthouse-final.json) | 100 / 100 / 100 / 100 | 0,30 s | 0 | 0 ms |
+
+Antes do ajuste final de foco, duas medições móveis locais registraram Performance 99 e TBT de 27 e 75 ms, ilustrando a variação do teste. Nas medições finais, o relatório atribuiu a maior parte do trabalho principal a estilo/layout e atividades não classificadas; não há base para afirmar uma causa única ou ganho garantido. A transferência local total foi de 72.718 bytes, sem compressão do servidor Python. TBT não é INP: o INP de usuários reais não foi medido.
+
+### Limites
+
+Os resultados se referem ao site estático servido localmente. A inspeção visual do preview protegido depende de autenticação; não foi criado link público de bypass. Permanecem abertas a revisão humana da #10 e as pendências das issues #2–#9, inclusive masters, materiais demonstrativos autorizados, disponibilidade comercial e dados reais de campo. Nenhuma publicação em produção ou merge foi feita.

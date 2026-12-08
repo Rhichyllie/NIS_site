@@ -49,3 +49,10 @@ As issues existentes já cobrem os pontos abaixo; não foram criadas duplicatas 
 - **#4:** há capturas de engenharia no repositório Tramita, sem autorização encontrada para uso comercial. Ordume dispõe de assets de marca; Elotria permanece documental. Revisar e autorizar capturas com dados sintéticos antes de usá-las no site.
 - **#7:** três estudos e uma implementação nativa estão registrados. A aprovação visual humana e o orçamento em dispositivos reais continuam pendentes.
 - **#9:** a seção institucional apresenta somente nome e contatos já documentados. Cases e depoimentos continuam sujeitos a fatos e autorização verificáveis.
+
+## Atualização V3.4 — [#10](https://github.com/Rhichyllie/NIS_site/issues/10)
+
+- **Problema:** a V3.3 foi considerada longa, com hero e duas ilustrações desconectados do objetivo comercial. **Objetivo:** tornar o caminho de produto a conversa mais claro e conciso.
+- **Prioridade:** P0 para revisão humana. **Escopo:** hero orbital, ordem e texto da homepage, seletor, cenas conceituais, CTA compartilhado, serviços e contato; sem alterações em produção.
+- **Dependências:** revisão do proprietário, disponibilidade de preview autenticado e confirmação comercial dos produtos. **Aceite:** aprovação visual e comercial explícita das mudanças e evidência de regressão satisfatória. **Evidências:** comparações e relatório de testes em [QUALITY-REPORT.md](QUALITY-REPORT.md). A issue permanece aberta até o aceite humano.
+- **Vínculos:** #2 continua para leitor de tela, zoom real, dispositivos e CI; #3 para masters; #4 para demonstrações e capturas autorizadas; #5 para disponibilidade e oferta; #6 para privacidade e medição; #7 para aprovação visual e movimento; #8 para pesquisa/indexação; #9 para provas comerciais. Não substituir essas tarefas pela conclusão visual da V3.4.
