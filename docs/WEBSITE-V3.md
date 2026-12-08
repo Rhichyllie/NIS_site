@@ -19,3 +19,10 @@ Nesta primeira candidata, nenhuma dependência JS nova é necessária.
 5. Revisar preview Vercel antes do merge. Não publicar produção a partir desta branch sem revisão.
 ## Fontes de informação
 Site institucional e README dos produtos, consultados para descrever capacidades sem divulgar detalhes internos. Nenhum dado privado de cliente deve entrar em material público.
+
+## V3.1 — conversão e experiência
+- Seletor por necessidade com quatro caminhos, CTAs contextuais e exemplos ilustrativos. Sem JS, os links são âncoras e todos os resultados ficam disponíveis.
+- FAQ comercial e preparação local de mensagem via WhatsApp (sem backend, persistência ou envio automático); aviso de confidencialidade. Contato direto continua disponível.
+- Movimento de seleção e paralaxe discreta com ponteiro fino, respeitando preferência por movimento reduzido. Referência https://web.dev/articles/animations-guide.
+- Próximo passo: medir conversão sem coletar conteúdo da conversa, após revisão de privacidade. Funil visita → interesse → conversa recebida → reunião → venda. Não confundir clique com lead recebido.
+- Referências de direção: https://www.nngroup.com/reports/b2b-websites-usability/ e https://www.navattic.com/report/b2b-buyer-first-best-practices-report-2024. Estudos orientam hipóteses, não garantem conversão.
