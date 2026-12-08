@@ -24,7 +24,7 @@ const engines = [['chromium', chromium, {channel:'chrome'}], ['firefox', firefox
       if (browser) await browser.close();
     }
   }
-  const target = path.join(__dirname, '..', 'docs', 'evidence', 'v34-browser-results.json');
+  const target = path.join(__dirname, '..', 'docs', 'evidence', 'v35-browser-results.json');
   fs.writeFileSync(target, JSON.stringify(results, null, 2) + '\n');
   console.log(JSON.stringify(results));
   if (results.some(result => result.failed)) process.exitCode = 1;

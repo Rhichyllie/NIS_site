@@ -1,0 +1,165 @@
+{
+  "checks": [
+    {
+      "name": "produtos.html: one shared CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "produtos.html: leads to contact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "tramita.html: one shared CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "tramita.html: leads to contact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "tramita.html: topic preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ordume.html: one shared CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ordume.html: leads to contact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ordume.html: topic preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "elotria.html: one shared CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "elotria.html: leads to contact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "elotria.html: topic preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "servicos.html: one shared CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "servicos.html: leads to contact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "servicos.html: topic preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "processos.html: one shared CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "processos.html: leads to contact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "processos.html: topic preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "gestao-documental.html: one shared CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "gestao-documental.html: leads to contact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "gestao-documental.html: topic preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "erp-para-comercio.html: one shared CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "erp-para-comercio.html: leads to contact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "erp-para-comercio.html: topic preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "automacao-de-processos.html: one shared CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "automacao-de-processos.html: leads to contact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "automacao-de-processos.html: topic preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "homepage WhatsApp prefill intercepted",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "prepared message retains Elotria and special characters",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1440: selector maintains frame and CTA positions",
+      "passed": true,
+      "detail": "[{\"key\":\"doc\",\"top\":53,\"button\":313,\"height\":416},{\"key\":\"retail\",\"top\":53,\"button\":313,\"height\":416},{\"key\":\"chat\",\"top\":53,\"button\":313,\"height\":416},{\"key\":\"custom\",\"top\":53,\"button\":313,\"height\":416}]"
+    },
+    {
+      "name": "390: selector maintains frame and CTA positions",
+      "passed": true,
+      "detail": "[{\"key\":\"doc\",\"top\":284,\"button\":581,\"height\":696},{\"key\":\"retail\",\"top\":284,\"button\":581,\"height\":696},{\"key\":\"chat\",\"top\":284,\"button\":581,\"height\":696},{\"key\":\"custom\",\"top\":284,\"button\":581,\"height\":696}]"
+    },
+    {
+      "name": "360: selector maintains frame and CTA positions",
+      "passed": true,
+      "detail": "[{\"key\":\"doc\",\"top\":284,\"button\":581,\"height\":696},{\"key\":\"retail\",\"top\":284,\"button\":581,\"height\":696},{\"key\":\"chat\",\"top\":284,\"button\":581,\"height\":696},{\"key\":\"custom\",\"top\":284,\"button\":581,\"height\":696}]"
+    },
+    {
+      "name": "no JS: all choices and direct WhatsApp remain available",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "failed": 0
+}

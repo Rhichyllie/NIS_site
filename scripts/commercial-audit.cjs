@@ -63,7 +63,7 @@ const variants = [
   await nojs.close();
   await browser.close();
   const failed = checks.filter(item => !item.passed);
-  fs.writeFileSync(path.join(__dirname,'..','docs','evidence','v34-commercial-audit.json'),JSON.stringify({checks,failed:failed.length},null,2)+'\n');
+  fs.writeFileSync(path.join(__dirname,'..','docs','evidence','v35-commercial-audit.json'),JSON.stringify({checks,failed:failed.length},null,2)+'\n');
   console.log(JSON.stringify({total:checks.length,failed:failed.length,failures:failed}));
   if (failed.length) process.exitCode = 1;
 })().catch(error => { console.error(error); process.exitCode = 1; });

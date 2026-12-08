@@ -12,7 +12,7 @@ const {chromium} = require(process.env.NIS_PLAYWRIGHT_MODULE || 'playwright');
   const after = await geometry();
   const actualZoomDetected = before.innerWidth !== after.innerWidth || before.devicePixelRatio !== after.devicePixelRatio || before.visualScale !== after.visualScale;
   const result = {environment:'Chrome headless',shortcut:'Control+Equal ×6',before,after,actualZoomDetected};
-  fs.writeFileSync(path.join(__dirname,'..','docs','evidence','v34-zoom-probe.json'),JSON.stringify(result,null,2)+'\n');
+  fs.writeFileSync(path.join(__dirname,'..','docs','evidence','v35-zoom-probe.json'),JSON.stringify(result,null,2)+'\n');
   console.log(JSON.stringify(result));
   await browser.close();
 })().catch(error => {console.error(error);process.exitCode=1});

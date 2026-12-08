@@ -124,3 +124,58 @@ Antes do ajuste final de foco, duas medições móveis locais registraram Perfor
 ### Limites
 
 Os resultados se referem ao site estático servido localmente. A inspeção visual do preview protegido depende de autenticação; não foi criado link público de bypass. Permanecem abertas a revisão humana da #10 e as pendências das issues #2–#9, inclusive masters, materiais demonstrativos autorizados, disponibilidade comercial e dados reais de campo. Nenhuma publicação em produção ou merge foi feita.
+
+## V3.5 — acabamento antes do lançamento
+
+Baseline 3ea768a5ac34cbaecde29a86b7c9ad05decb114d, com checkout limpo. O hero e a ordem principal da homepage foram preservados; a única alteração no arquivo do hero foi a prioridade de carregamento do símbolo existente. A navegação mobile é inicializada imediatamente após o cabeçalho para evitar mudança de altura antes do conteúdo; sem JavaScript os links permanecem visíveis, e o menu também funciona se o script secundário falhar.
+
+O CTA usa órbitas e dois pontos SVG com movimento contínuo somente enquanto o gráfico estiver visível, a aba ativa e o movimento permitido. As três perguntas anteriores foram mantidas; quatro novas ficam no grupo nativo “Mais perguntas”. A estrutura, os textos principais, as cenas e os status comerciais dos produtos foram preservados. Os heroes de serviços, método e contato ganharam ilustrações institucionais; o de produtos conserva a órbita NIS e os de produto conservam os diagramas conceituais.
+
+### Tamanho da homepage
+
+O mesmo [método da V3.4](../scripts/homepage-metrics.cjs), Chrome em 1440 × 900 e estado inicial, registrou 344 → 346 palavras renderizadas no body, 282 → 284 no conteúdo principal e 43 → 43 na primeira dobra. As duas palavras adicionais são o controle “Mais perguntas”; as novas respostas permanecem fechadas inicialmente. O número de seções ficou em seis, o início dos produtos em 757 px e a altura total em 5.288 → 5.290 px. [Medição V3.4](evidence/v34-home-final.json) · [medição V3.5](evidence/v35-home-final.json).
+
+### Comparação visual
+
+Capturas locais reais em Chrome com movimento reduzido; cada par usa a mesma resolução:
+
+| Área | V3.4 | V3.5 |
+| --- | --- | --- |
+| Header desktop | [antes](evidence/v35-before-header-desktop.png) | [depois](evidence/v35-after-header-desktop.png) |
+| Header mobile aberto | [antes](evidence/v35-before-header-mobile-open.png) | [depois](evidence/v35-after-header-mobile-open.png) |
+| CTA desktop | [antes](evidence/v35-before-cta.png) | [depois](evidence/v35-after-cta.png) |
+| CTA mobile | [antes](evidence/v35-before-cta-mobile.png) | [depois](evidence/v35-after-cta-mobile.png) |
+| Produtos | [antes](evidence/v35-before-hero-produtos.png) | [depois](evidence/v35-after-hero-produtos.png) |
+| Serviços | [antes](evidence/v35-before-hero-servicos.png) | [depois](evidence/v35-after-hero-servicos.png) |
+| Como trabalhamos | [antes](evidence/v35-before-hero-processos.png) | [depois](evidence/v35-after-hero-processos.png) |
+| Contato | [antes](evidence/v35-before-hero-contato.png) | [depois](evidence/v35-after-hero-contato.png) |
+| Tramita | [antes](evidence/v35-before-hero-tramita.png) | [depois](evidence/v35-after-hero-tramita.png) |
+| Ordume | [antes](evidence/v35-before-hero-ordume.png) | [depois](evidence/v35-after-hero-ordume.png) |
+| Elotria | [antes](evidence/v35-before-hero-elotria.png) | [depois](evidence/v35-after-hero-elotria.png) |
+| Homepage integral | [antes](evidence/v35-before-home-full.png) | [depois](evidence/v35-after-home-full.png) |
+
+### Desempenho local
+
+Lighthouse 13.7.0, Chrome 158 headless, servidor Python local. Categorias na ordem Performance / Accessibility / Best Practices / SEO. As medições são de laboratório e variam com a carga da máquina.
+
+| Medição | Categorias | LCP | CLS | TBT |
+| --- | --- | ---: | ---: | ---: |
+| [V3.4 no mesmo ambiente, 1](evidence/v35-lighthouse-v34-baseline-1.json) | 100 / 100 / 100 / 100 | 1,45 s | 0 | 0 ms |
+| [V3.4 no mesmo ambiente, 2](evidence/v35-lighthouse-v34-baseline-2.json) | 100 / 100 / 100 / 100 | 1,36 s | 0,060 | 0 ms |
+| [V3.5 mobile final, 1](evidence/v35-lighthouse-final-mobile-1.json) | 100 / 100 / 100 / 100 | 1,30 s | 0 | 0 ms |
+| [V3.5 mobile final, 2](evidence/v35-lighthouse-final-mobile-2.json) | 90 / 100 / 100 / 100 | 1,54 s | 0,0003 | 425 ms |
+| [V3.5 mobile final, 3](evidence/v35-lighthouse-final-mobile-3.json) | 100 / 100 / 100 / 100 | 1,14 s | 0 | 70 ms |
+| [V3.5 desktop final](evidence/v35-lighthouse-final-desktop.json) | 100 / 100 / 100 / 100 | 0,31 s | 0 | 8 ms |
+
+Antes da correção do menu, uma [medição mobile](evidence/v35-lighthouse-mobile-2.json) registrou CLS 0,112; outra [registrou TBT 333 ms](evidence/v35-lighthouse-mobile-1.json). A inicialização antecipada removeu o salto observado nas medições finais. A prioridade do símbolo foi explicitada, mas as amostras não comprovam ganho de LCP. Três medições intermediárias também registraram TBT de [120](evidence/v35-lighthouse-priority-mobile-1.json), [311](evidence/v35-lighthouse-priority-mobile-2.json) e [0 ms](evidence/v35-lighthouse-priority-mobile-3.json). Nas medições finais ele oscilou de 0 a 425 ms, enquanto as duas amostras da V3.4 registraram 0 ms: é uma diferença a investigar em preview e dispositivos reais, sem atribuição causal comprovada. TBT não é INP; não há dados de INP de campo.
+
+### Testes e limites
+
+- Instalação de requirements, renderização e verificador: executados. A verificação passou em **11 páginas e 30 assets**, incluindo metadados, sitemap, links e paridade.
+- [Playwright](evidence/v35-browser-results.json): **102/102 verificações em cada motor** Chromium 158, Firefox 159 e WebKit 27.2, com 11 páginas em seis larguras. Inclui menu, teclado, FAQ adicional, seletor, hash, CTAs, WhatsApp interceptado, ausência de overflow e erros de console, fallback sem JS e menu funcional quando o script secundário falha. Verifica também que o movimento do CTA é pausado fora da tela e com preferência reduzida.
+- [Auditoria comercial](evidence/v35-commercial-audit.json): 32/32; nenhuma mensagem enviada. Uma tentativa concorrente encontrou recusas do servidor local; a matriz e a auditoria foram repetidas isoladamente sem erros.
+- [axe-core 4.11](evidence/v35-accessibility.json): 25 auditorias, incluindo FAQ e menu expandidos, sem violações automáticas. Em 14 auditorias houve contraste inconclusivo; isso requer inspeção humana. Amostras calculadas dos novos botões Ordume e Elotria: 6,27:1 e 10,44:1, respectivamente.
+- Reflow equivalente a 200%: 11/11 páginas sem overflow em viewport CSS de 720 px. O [teste do atalho de zoom real](evidence/v35-zoom-probe.json) não alterou o zoom no Chrome headless e não foi considerado aprovado. Leitor de tela, zoom real, dispositivos físicos e revisão dos contrastes inconclusivos permanecem pendentes.
+- Na medição local sem compressão de servidor, a transferência total da homepage foi 80.790 bytes. Os arquivos HTML/CSS/JS mediram, respectivamente, 5.946 / 9.571 / 2.375 bytes em gzip local; esses números não representam necessariamente a transferência no preview ou em produção.
+
+**Parecer: NO-GO para publicação em produção.** A candidata está pronta para revisão humana, mas as issues P0 [#2](https://github.com/Rhichyllie/NIS_site/issues/2), [#3](https://github.com/Rhichyllie/NIS_site/issues/3) e [#5](https://github.com/Rhichyllie/NIS_site/issues/5) seguem abertas para acessibilidade manual/preview, masters e confirmação da oferta comercial. A variação de TBT também requer investigação. A issue [#10](https://github.com/Rhichyllie/NIS_site/issues/10) permanece aberta para revisão da V3.5. Nenhum merge ou publicação em produção foi feito.

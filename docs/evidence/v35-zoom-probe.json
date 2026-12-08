@@ -1,0 +1,15 @@
+{
+  "environment": "Chrome headless",
+  "shortcut": "Control+Equal ×6",
+  "before": {
+    "innerWidth": 1440,
+    "devicePixelRatio": 1,
+    "visualScale": 1
+  },
+  "after": {
+    "innerWidth": 1440,
+    "devicePixelRatio": 1,
+    "visualScale": 1
+  },
+  "actualZoomDetected": false
+}

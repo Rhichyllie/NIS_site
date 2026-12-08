@@ -37,7 +37,7 @@ if (!/^[a-z0-9-]+$/.test(label)) throw new Error('Use a simple evidence label');
       documentHeight:document.documentElement.scrollHeight
     };
   });
-  const output = path.join(__dirname,'..','docs','evidence','v34-home-' + label + '.json');
+  const output = path.join(__dirname,'..','docs','evidence','v35-home-' + label + '.json');
   fs.writeFileSync(output, JSON.stringify(result,null,2)+'\n');
   console.log(JSON.stringify(result));
   await browser.close();

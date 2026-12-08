@@ -56,3 +56,7 @@ As issues existentes já cobrem os pontos abaixo; não foram criadas duplicatas 
 - **Prioridade:** P0 para revisão humana. **Escopo:** hero orbital, ordem e texto da homepage, seletor, cenas conceituais, CTA compartilhado, serviços e contato; sem alterações em produção.
 - **Dependências:** revisão do proprietário, disponibilidade de preview autenticado e confirmação comercial dos produtos. **Aceite:** aprovação visual e comercial explícita das mudanças e evidência de regressão satisfatória. **Evidências:** comparações e relatório de testes em [QUALITY-REPORT.md](QUALITY-REPORT.md). A issue permanece aberta até o aceite humano.
 - **Vínculos:** #2 continua para leitor de tela, zoom real, dispositivos e CI; #3 para masters; #4 para demonstrações e capturas autorizadas; #5 para disponibilidade e oferta; #6 para privacidade e medição; #7 para aprovação visual e movimento; #8 para pesquisa/indexação; #9 para provas comerciais. Não substituir essas tarefas pela conclusão visual da V3.4.
+
+## Atualização V3.5
+
+O proprietário aprovou quase toda a V3.4 e solicitou acabamento em navegação, CTA, heroes internos e FAQ. A #10 segue aberta para revisar a V3.5 e confirmar o aceite; as dependências e evidências das issues #2–#9 continuam válidas. A revisão de prontidão para produção deve considerar especialmente masters, disponibilidade comercial, acessibilidade manual e o preview autenticado.

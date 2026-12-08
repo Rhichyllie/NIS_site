@@ -1,6 +1,6 @@
 # Movimento NIS V3.2
 
-O conceito interno NIS Flux representa uma informação passando por etapas. A linha do hero é traçada uma vez; o seletor revela a alternativa escolhida e seus passos em sequência; elementos editoriais podem receber uma entrada curta ao aparecer. Os rótulos continuam legíveis e a sequência é compreensível sem movimento. Não há controle da rolagem nem animação infinita.
+O conceito interno NIS Flux representa uma informação passando por etapas. A linha do hero é traçada uma vez; o seletor revela a alternativa escolhida e seus passos em sequência; elementos editoriais podem receber uma entrada curta ao aparecer. Os rótulos continuam legíveis e a sequência é compreensível sem movimento. Não há controle da rolagem. A animação contínua acrescentada na V3.5 está descrita abaixo.
 
 ## Implementação e acessibilidade
 
@@ -41,3 +41,7 @@ Para três revelações independentes e um hero curto, CSS/SVG, `IntersectionObs
 O proprietário rejeitou a composição Travessia descrita acima; ela é mantida neste documento como histórico. O hero atual usa o símbolo existente da NIS e três elipses relacionadas à composição aprovada da página de produtos. Pontos percorrem essas elipses em SVG, em até duas voltas; o deslocamento por ponteiro é limitado a 8 px horizontalmente e 6 px verticalmente. Em mobile, sem JavaScript, sem suporte ou com movimento reduzido os pontos ficam estáticos. Ao mudar a preferência, o movimento é interrompido. Não há dependência de runtime adicional nem rolagem controlada.
 
 O seletor conserva a troca discreta iniciada pela escolha, links por hash e todos os resultados sem JavaScript. As linhas das ilustrações representam sequências conceituais, não processamento real; produtos, descrições, status e CTAs nunca dependem da animação.
+
+## V3.5 — CTA e microinterações
+
+No CTA compartilhado, dois pontos percorrem órbitas SVG em ciclos lentos e as linhas variam discretamente de intensidade. O movimento só começa quando o gráfico entra na tela e o navegador suporta os controles SVG; é pausado ao sair da tela, quando a aba fica oculta ou quando o visitante prefere movimento reduzido. Sem JavaScript, sem suporte ou com movimento reduzido, os pontos permanecem estáticos. O cabeçalho muda apenas superfície e sombra ao rolar, mantendo a mesma altura; links e botões recebem respostas curtas de hover e foco. Nenhuma biblioteca foi adicionada.

@@ -34,3 +34,9 @@ Os três estudos foram produzidos em HTML/SVG, com a mesma escala, e podem ser r
 A avaliação humana rejeitou os planos da Travessia e aprovou o símbolo com órbitas da página de produtos. A homepage agora reaproveita o arquivo nis-symbol.svg existente, sem redesenhá-lo, e a mesma geometria orbital em escala maior, com luz contida e texto independente. A disponibilidade do master institucional continua na issue #3; o SVG atual não é apresentado como master confirmado.
 
 O showcase alternado, o documento do Tramita e o rodapé foram preservados. Os novos diagramas Ordume (compra, estoque, venda) e Elotria (conversa, catálogo, pedido) são conceituais e mantêm seus SVGs de marca e estados comerciais. O seletor usa uma grade consistente e o convite final é um único componente compartilhado com conteúdo contextual. Ver comparações em [QUALITY-REPORT.md](QUALITY-REPORT.md).
+
+## V3.5 — acabamento
+
+A abertura e a ordem da homepage foram preservadas. O cabeçalho ganhou indicação de página ativa, superfície mais definida ao rolar e menu mobile em duas colunas. O CTA compartilhado mantém texto e ações agrupados e utiliza a composição orbital já existente, agora com movimento controlado.
+
+Os heroes institucionais usam composições próprias para serviços, método e contato; produtos conserva o símbolo orbital. Os três heroes de produto mantêm as cenas conceituais e os SVGs originais, com enquadramento e cores de ação coerentes com cada identidade. As novas respostas ficam no grupo expansível “Mais perguntas”, sem acrescentar seção à homepage.
