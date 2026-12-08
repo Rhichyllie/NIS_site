@@ -60,6 +60,23 @@ Acesse:
 http://localhost:8000
 ```
 
+Para repetir a matriz V3.3 no Windows, sirva `public/` na porta 8765 e instale as ferramentas isoladamente em `tmp/` (não são dependências de produção):
+
+```powershell
+python -m http.server 8765 --bind 127.0.0.1 --directory public
+# Em outro terminal, no diretório do repositório:
+npm install --prefix tmp/browser-tools --no-save playwright@1.65.2
+npm install --prefix tmp/a11y-tools --no-save @axe-core/playwright@4.11.0
+$env:PLAYWRIGHT_BROWSERS_PATH = (Join-Path (Get-Location) 'tmp/browser-binaries')
+node tmp/browser-tools/node_modules/playwright/cli.js install firefox webkit
+$env:NIS_PLAYWRIGHT_MODULE = (Resolve-Path 'tmp/browser-tools/node_modules/playwright').Path
+$env:NIS_AXE_MODULE = (Resolve-Path 'tmp/a11y-tools/node_modules/@axe-core/playwright').Path
+node scripts/browser-multiengine.cjs
+node scripts/accessibility-audit.cjs
+```
+
+O runner usa Google Chrome instalado para Chromium. Os resultados ficam em `docs/evidence/`; não execute mensagens reais de WhatsApp durante os testes.
+
 ## Fluxo de Edição
 
 1. Edite templates em `templates/` e os assets V3 em `static/v3/`.

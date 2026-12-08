@@ -36,3 +36,11 @@ O contato aceita `?interesse=tramita|ordume|elotria|servicos`, sem dados pessoai
 O gerador produz 11 páginas, `robots.txt` e sitemap com canonicals de produção. Metadados específicos, Open Graph e Organization usam dados já presentes no site. O cartão social 1200×630 é gerado a partir de `static/v3/social-card.svg`, que utiliza o lockup NIS existente; o master institucional permanece pendente. Os SVGs Ordume não foram alterados. O preview consultado retornou `X-Robots-Tag: noindex` e autenticação Vercel; a [documentação da Vercel](https://vercel.com/docs/headers/response-headers) descreve a proteção para previews, com exceções quando há domínio de produção atribuído. Não existe `noindex` global no HTML de produção.
 
 Ver [QUALITY-REPORT.md](QUALITY-REPORT.md) para os testes realizados e limites, e [ROADMAP.md](ROADMAP.md) para pendências vinculadas às issues. A revisão de marca, disponibilidade comercial, provas reais e preview protegido continua obrigatória antes de uma publicação em produção.
+
+## V3.3 — Signature Experience
+
+O hero usa a direção Travessia, escolhida após três estudos registrados no [sistema de design](DESIGN-SYSTEM.md). A geometria em profundidade é uma ilustração de fluxo e não altera o símbolo NIS. O movimento é progressivo, respeita preferência reduzida e mantém o conteúdo visível. As histórias de Tramita, Ordume e Elotria têm composições próprias e são identificadas como conceituais; os SVGs de marca existentes são preservados.
+
+A pesquisa dos repositórios em dezembro de 2026 encontrou capturas de engenharia e um arquivo de wordmark do Tramita, assets de marca do Ordume e a identidade Continuum da Elotria. Não foi comprovada a aprovação do wordmark Tramita para esta aplicação nem encontrada autorização para publicar as capturas como material comercial; nenhum deles foi substituído ou copiado para o site. O repositório Elotria confirma fase documental em revisão, sem aplicação executável. As issues #3 e #4 continuam abertas para masters e demonstrações aprovadas.
+
+O seletor mantém links por necessidade, CTAs com contexto e fallback sem JavaScript. A seção institucional usa nome e canais já documentados pela NIS, sem depoimentos, clientes ou métricas inventados. A avaliação de GSAP e a gramática nativa constam em [MOTION-DESIGN.md](MOTION-DESIGN.md).

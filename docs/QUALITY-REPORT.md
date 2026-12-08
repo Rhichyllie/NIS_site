@@ -31,3 +31,38 @@ A meta móvel de performance ≥90 não foi consistente: uma execução registro
 ## Limites restantes
 
 WebKit, Firefox, zoom de navegador, leitor de tela, revisão humana de contraste e dispositivos reais não foram executados. Não há medição de conversão ou INP de campo. CI de smoke sem segredos, preview autenticado, validação comercial, masters e demonstrações reais permanecem nas issues [#2–#9](ROADMAP.md). Não foi feito merge nem publicação em produção.
+
+## V3.3 — Signature Experience
+
+Baseline aceito: `6c61d2953f45d6e55bd12ca1ad39f98f31de90c4`, branch limpa e sem commits remotos posteriores ao início. O gerador e o verificador passaram novamente em Python 3.12.6: 11 páginas, canonicals, sitemap, links e 30 assets em paridade. Os SVGs de Tramita, Ordume e Elotria não foram alterados.
+
+### Navegadores e acessibilidade
+
+- [Matriz Playwright](evidence/v33-browser-results.json): **88/88 em cada motor**, Chromium 158, Firefox 159 e WebKit 27.2. Cada motor percorreu 11 páginas em 360, 390, 768, 1024, 1440 e 1920 px, além de teclado, menu, seletor e seus quatro CTAs, FAQ, contato interceptado, caracteres especiais, ponteiro fino, movimento reduzido e fallback sem JavaScript. Nenhuma mensagem foi enviada.
+- O WebKit em sua configuração padrão inicialmente pulava links ao pressionar Tab. Os links passaram a ter `tabindex="0"` explícito, preservando a ordem do documento inclusive sem JS; o teste passou nos três motores. O smoke também aceita `304` do cache como resposta HTTP válida.
+- [axe-core 4.11](evidence/v33-accessibility.json): 22 auditorias WCAG automatizadas, nas 11 páginas em 390 e 1440 px, sem violações detectadas. Oito auditorias retornaram contraste **inconclusivo** para rótulos decorativos sobre arte/gradiente das páginas legadas. Para esses rótulos, amostras calculadas nas cores e extremos estimados de fundo ficaram entre **4,91:1 e 9,41:1**; isso não substitui revisão visual humana de todos os estados.
+- Reflow equivalente a uma janela de 1440 px em zoom 200%: 11/11 páginas sem overflow em viewport CSS de 720 px. A automação gráfica não conseguiu acessar a janela do navegador; o controle de zoom real não foi testado. Leitor de tela e dispositivos físicos também não foram testados.
+
+### Desempenho local e investigação do TBT
+
+Lighthouse 13.7.0/Chrome headless 158 em `127.0.0.1`; as categorias estão na ordem Performance / Accessibility / Best Practices / SEO. Os valores variam com a máquina e não representam usuários em produção.
+
+| Execução | Categorias | LCP | CLS | TBT |
+| --- | --- | ---: | ---: | ---: |
+| [V3.2, nova referência móvel](evidence/v33-v32-mobile-lighthouse.json) | 100 / 100 / 100 / 100 | 0,9 s | 0,06 | 10 ms |
+| [V3.3, entrada animada móvel 1](evidence/v33-mobile-lighthouse-1.json) | 83 / 100 / 100 / 100 | 1,1 s | 0 | 710 ms |
+| [V3.3, entrada animada móvel 2](evidence/v33-mobile-lighthouse-2.json) | 91 / 100 / 100 / 100 | 1,1 s | 0,06 | 350 ms |
+| [V3.3, movimento reduzido](evidence/v33-mobile-lighthouse-reduced.json) | 100 / 100 / 100 / 100 | 1,1 s | 0,06 | 0 ms |
+| [V3.3 final, móvel 1](evidence/v33-mobile-lighthouse-final-1.json) | 100 / 100 / 100 / 100 | 1,1 s | 0,06 | 0 ms |
+| [V3.3 final, móvel 2](evidence/v33-mobile-lighthouse-final-2.json) | 99 / 100 / 100 / 100 | 1,3 s | 0,06 | 40 ms |
+| [V3.3 final, desktop](evidence/v33-desktop-lighthouse.json) | 100 / 100 / 100 / 100 | 0,3 s | 0 | 0 ms |
+
+As tarefas longas das execuções lentas foram classificadas pelo Lighthouse como `other`, sem atribuição a script. A entrada do hero foi simplificada em mobile, a leitura forçada de layout na seleção foi removida e o observador foi restrito às histórias de produto. As duas medições finais melhoraram, mas as amostras não demonstram causalidade nem eliminam a necessidade de repetir em preview e dispositivos reais. O LCP ficou maior que na referência local, ainda abaixo da meta de 2,5 s. INP de campo não foi medido.
+
+O CSS e JS ativos medem 32.389 e 5.358 bytes (8.185 e 1.962 bytes em gzip local). A transferência total na medição local, sem compressão do servidor Python, passou de 59.648 para 74.251 bytes. Nenhuma biblioteca de motion foi incluída; comparação e licença estão em [MOTION-DESIGN.md](MOTION-DESIGN.md).
+
+### Comparação visual e pendências
+
+[Hero V3.2 desktop](evidence/v33-before-desktop.png) · [Hero V3.3 desktop](evidence/v33-after-desktop.png) · [V3.2 mobile](evidence/v33-before-mobile.png) · [V3.3 mobile](evidence/v33-after-mobile.png) · [página V3.3 completa](evidence/v33-after-full.png) · [Ordume V3.3](evidence/v33-after-ordume.png). Os três estudos estão em [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md).
+
+As capturas encontradas no repositório Tramita são evidências de engenharia, sem aprovação identificada para publicação comercial; não foram incorporadas. Permanecem abertas as confirmações de masters, demonstrações reais, oferta comercial e revisão visual autenticada do preview nas issues #2–#9. A V3.3 é candidata para revisão humana, não autorização de produção.

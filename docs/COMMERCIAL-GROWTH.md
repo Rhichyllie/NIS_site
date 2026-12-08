@@ -25,3 +25,7 @@ O seletor e as páginas de intenção ligam para o formulário de contato com o 
 Nenhum analytics, cookie de rastreamento ou CRM foi ativado. Após revisão de privacidade, definir eventos agregados como `solution_selected`, `product_view`, `contact_intent` e `whatsapp_outbound`, sem nomes, telefone ou texto livre. Conferir política de privacidade, consentimento quando aplicável, retenção e acesso antes de instrumentar. Conversas recebidas, reuniões, propostas e vendas devem vir de registro comercial ou CRM, não de cliques. Só calcular taxas com denominadores e períodos conhecidos; não há baseline real de conversão neste trabalho.
 
 Elotria ou CRM poderão receber o funil no futuro após definição de integração, responsável, segurança e retenção. Pesquisa de termos, validação com compradores e Search Console dependem de acesso e aprovação; ver issues [#5](https://github.com/Rhichyllie/NIS_site/issues/5), [#6](https://github.com/Rhichyllie/NIS_site/issues/6) e [#8](https://github.com/Rhichyllie/NIS_site/issues/8).
+
+## Evolução V3.3
+
+As histórias dos produtos apresentam uma tarefa compreensível e um CTA de interesse ou demonstração ao lado do link de detalhes. Comércio, serviços, logística e indústria também apontam para páginas relacionadas a suas necessidades. A seção institucional identifica a NIS e seus canais já divulgados, sem números, clientes ou depoimentos não comprovados. As imagens dos produtos permanecem diagramas conceituais: não registram eventos nem representam telas operacionais.

@@ -22,3 +22,16 @@ O conceito interno NIS Flux representa uma informação passando por etapas. A l
 | [Lucide](https://lucide.dev/sponsor) | Ícones sob licença ISC; não há necessidade de acrescentar uma biblioteca de ícones. |
 
 Antes de qualquer dependência futura: fixar versão, verificar licença comercial vigente, manutenção, segurança, compatibilidade, tamanho transferido e comportamento com movimento reduzido. As versões de navegadores mais antigos e leitores de tela ainda requerem verificação humana, conforme a issue #2.
+
+## V3.3 — gramática de assinatura
+
+- **Travessia:** no desktop os dois planos do hero se aproximam uma vez e as linhas aparecem como conexões; a chamada e os botões não ficam ocultos. Em ponteiro fino e com movimento permitido, a composição responde a um deslocamento limitado do cursor; não há cursor artificial. Em telas de até 760 px a entrada do hero é estática para reduzir trabalho inicial; a seleção e as histórias de produtos continuam com movimentos curtos quando permitidos.
+- **Produtos:** cada cena tem um traço próprio — documento, trama e percurso conversacional — que se desenha quando a história entra na tela. O texto, o status e os CTAs não dependem da animação.
+- **Seleção:** a troca do fluxo no navegador usa Web Animations API apenas após a escolha do visitante. A navegação por âncoras continua funcional sem JavaScript. Foi removida a leitura forçada de layout usada para reiniciar a animação anterior e o observador genérico de todos os elementos de entrada.
+- **Preferências:** CSS deixa uma composição estática em `prefers-reduced-motion`; o JavaScript não inicia movimento de seleção nessa preferência. Sem suporte a observador ou Web Animations, o conteúdo permanece visível.
+
+### Comparação prática GSAP / nativo
+
+Foi inspecionado o pacote oficial **GSAP 3.15.1**, sob a [licença padrão](https://gsap.com/community/standard-license/), que permite o uso considerado aqui e contém restrições específicas para ferramentas de criação visual concorrentes. Os arquivos distribuídos `gsap.min.js` e `ScrollTrigger.min.js` mediram respectivamente 73.357 e 44.683 bytes, ou 28.448 e 17.991 bytes em gzip local (sem tree-shaking). [ScrollTrigger](https://gsap.com/docs/v3/Plugins/ScrollTrigger/) seria útil para linhas do tempo e sincronizações complexas, com configuração de preferências e limpeza por `gsap.matchMedia`.
+
+Para três revelações independentes e um hero curto, CSS/SVG, `IntersectionObserver` e Web Animations resolvem o comportamento sem acrescentar esse custo de download ou dependência. Nenhuma biblioteca de motion foi incluída em produção. Essa é uma decisão para o escopo atual, não uma afirmação de que GSAP seria sempre mais lento. Reavaliar com uma necessidade concreta e orçamento medido.

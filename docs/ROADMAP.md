@@ -41,3 +41,11 @@ As issues existentes já cobrem os pontos abaixo; não foram criadas duplicatas 
 - **Problema / objetivo:** ainda não há depoimentos ou resultados autorizados; ampliar a prova comercial verificável.
 - **Prioridade:** P2. **Escopo:** demonstrações, casos aprovados, FAQ de produto e materiais consistentes.
 - **Dependências:** autorização de clientes, dados verificáveis e disponibilidade dos produtos. **Aceite:** somente fatos e materiais aprovados publicados. **Evidências:** autorizações e fontes dos resultados.
+
+## Atualização V3.3
+
+- **#2:** Chromium, Firefox e WebKit passaram na matriz automatizada; permanecem revisão com leitor de tela, zoom real de navegador, dispositivos físicos, CI e preview autenticado. O reflow equivalente a 200% foi verificado, mas o controle gráfico de zoom não respondeu no ambiente de automação.
+- **#3:** o repositório Tramita contém um wordmark, mas sua aprovação para esta aplicação não foi comprovada. Confirmar com o responsável antes de substituir o símbolo em uso.
+- **#4:** há capturas de engenharia no repositório Tramita, sem autorização encontrada para uso comercial. Ordume dispõe de assets de marca; Elotria permanece documental. Revisar e autorizar capturas com dados sintéticos antes de usá-las no site.
+- **#7:** três estudos e uma implementação nativa estão registrados. A aprovação visual humana e o orçamento em dispositivos reais continuam pendentes.
+- **#9:** a seção institucional apresenta somente nome e contatos já documentados. Cases e depoimentos continuam sujeitos a fatos e autorização verificáveis.
