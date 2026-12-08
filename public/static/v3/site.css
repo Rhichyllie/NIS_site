@@ -94,14 +94,15 @@ img{height:auto}
 .guide-section .guide-option{grid-template-columns:minmax(0,1fr) auto;align-items:center;min-height:70px;padding:17px 18px}
 .guide-section .guide-option:hover,.guide-section .guide-option[aria-current=true]{transform:none}
 .guide-section .guide-results{padding:clamp(28px,4vw,52px)}
-.guide-section .guide-enhanced .guide-result{min-height:380px;display:flex;flex-direction:column;align-items:flex-start}
+.guide-section .guide-enhanced .guide-result{min-height:310px;display:flex;flex-direction:column;align-items:flex-start}
 .guide-section .guide-enhanced .guide-result[hidden]{display:none}
 .guide-section .guide-top{width:100%;min-height:64px;flex-wrap:nowrap}
 .guide-section .guide-top img{width:145px;height:60px;object-position:left center}
 .guide-section .guide-top span{text-align:right}
 .guide-section .guide-result h3{margin-top:18px;font-size:clamp(1.9rem,2.6vw,2.65rem)}
 .guide-section .guide-result p{margin-top:12px}
-.guide-section .guide-flow{margin-top:22px}
+.guide-section .guide-flow{margin-top:22px;gap:7px}
+.guide-section .guide-flow>div{padding:0;border:0;background:none;font-size:.8rem;gap:4px}
 .guide-section .guide-result .guide-micro{margin-top:8px}
 .guide-section .guide-result .actions{margin-top:auto;padding-top:22px;align-items:center}
 .ordume-goods,.continuum-journey{height:200px}
@@ -129,7 +130,7 @@ img{height:auto}
   .guide-section .guide-options{padding:12px}
   .guide-section .guide-option{min-height:58px;padding:14px}
   .guide-section .guide-results{padding:26px}
-  .guide-section .guide-enhanced .guide-result{min-height:475px}
+  .guide-section .guide-enhanced .guide-result{min-height:385px}
   .commercial-cta{grid-template-columns:1fr}
   .commercial-mark{display:none}
   .service-problem-list article{grid-template-columns:1fr;gap:12px}
