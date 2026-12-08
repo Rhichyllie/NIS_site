@@ -49,3 +49,10 @@ img{height:auto}
 @media(max-width:760px){.flux-hero-grid,.problem-layout,.showcase-row,.method-layout{grid-template-columns:1fr}.flux-hero-grid{padding-block:65px 45px;gap:46px}.flux-hero h1{font-size:clamp(3rem,11vw,4.7rem)}.flux-hero-visual{min-height:260px;padding:17px}.flux-node{min-height:104px}.flux-node strong{font-size:.77rem}.flux-hero-foot{font-size:.61rem}.problem-band{padding-block:52px}.problem-layout{gap:30px}.showcase-brand{min-height:230px}.showcase-copy{padding:30px 0 42px}.showcase-row+.showcase-row{padding-top:0}.sector:nth-child(2){border-right:0}.sector:nth-child(-n+2){border-bottom:1px solid var(--line)}.method-layout{gap:38px}}
 @media(max-width:380px){.flux-hero h1{font-size:2.9rem}.flux-node{padding:9px}.flux-node strong{font-size:.69rem}.flux-hero-foot{flex-direction:column}.sector{border-right:0;border-bottom:1px solid var(--line)}.sector:last-child{border-bottom:0}}
 @media(prefers-reduced-motion:reduce){.flux-path-line{animation:none}}
+
+/* Product and service details follow the same editorial rules. */
+.features{gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature{background:transparent;border:0;border-right:1px solid var(--line);border-radius:0;padding:32px}.feature:last-child{border-right:0}
+.diagram{border-radius:0;box-shadow:var(--shadow-soft)}.flow-step{border:0;border-left:3px solid #8fb1e7;border-radius:0;margin:0;padding:14px 18px;background:#f7fafc}.connector{height:12px;background:#246bfd}
+@media(max-width:760px){.feature{border-right:0;border-bottom:1px solid var(--line);padding:26px 0}.feature:last-child{border-bottom:0}}
+.intent-aside{border:1px solid #5b7692;background:#142c45;min-height:300px;padding:28px;display:flex;flex-direction:column;justify-content:space-between}.intent-aside span,.intent-aside small{font:600 .68rem/1.4 ui-monospace,monospace;letter-spacing:.08em;color:#a9c2d5}.intent-aside strong{font-size:1.35rem;line-height:1.25}.ordume-aside{background:var(--ordume-linen);border-color:var(--ordume-canvas);color:var(--ordume-void)}.ordume-aside span,.ordume-aside small{color:var(--ordume-thread)}

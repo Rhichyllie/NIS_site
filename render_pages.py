@@ -14,7 +14,10 @@ PAGES = [
     "elotria.html",
     "servicos.html",
     "processos.html",
-    "contato.html"
+    "contato.html",
+    "gestao-documental.html",
+    "erp-para-comercio.html",
+    "automacao-de-processos.html"
 ]
 OUTPUT_DIR.mkdir(exist_ok=True)
 env = Environment(loader=FileSystemLoader(TEMPLATE_DIR), autoescape=select_autoescape(["html"]), keep_trailing_newline=True)
@@ -28,6 +31,13 @@ for page in PAGES:
     with (OUTPUT_DIR / page).open("w", encoding="utf-8", newline="\n") as output:
         output.write(html)
     print(f"[OK] {page}")
+# Keep discovery files reproducible and scoped to the production canonical host.
+origin = "https://www.nisconsultoria.com.br"
+urls = [f"{origin}/" if page == "index.html" else f"{origin}/{page}" for page in PAGES]
+sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+sitemap += ''.join(f'  <url><loc>{url}</loc></url>\n' for url in urls) + '</urlset>\n'
+(OUTPUT_DIR / "sitemap.xml").write_bytes(sitemap.encode("utf-8"))
+(OUTPUT_DIR / "robots.txt").write_bytes(f"User-agent: *\nAllow: /\nSitemap: {origin}/sitemap.xml\n".encode("utf-8"))
 if PUBLIC_STATIC_DIR.exists():
     shutil.rmtree(PUBLIC_STATIC_DIR)
 shutil.copytree(STATIC_DIR, PUBLIC_STATIC_DIR)
